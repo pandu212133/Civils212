@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-11T15:52:10.771084+00:00",
+  "checkedAt": "2026-12-12T15:07:56.492014+00:00",
   "sources": [
     {
       "name": "Akashvani · Andhra Pradesh",
       "status": "ok",
-      "count": 5,
+      "count": 19,
       "region": "Andhra Pradesh"
     },
     {
@@ -15,14 +15,14 @@
     },
     {
       "name": "Akashvani · National",
-      "status": "empty",
-      "count": 0,
+      "status": "ok",
+      "count": 10,
       "region": "India"
     },
     {
       "name": "Akashvani · International",
-      "status": "empty",
-      "count": 0,
+      "status": "ok",
+      "count": 10,
       "region": "World"
     },
     {
@@ -51,6 +51,526 @@
     }
   ],
   "items": [
+    {
+      "id": "a598bc46b06217ba7ffa",
+      "title": "Andhra Pradesh lines up ₹1 lakh crore push to remake Rayalaseema's fruit economy - food.economictimes.indiatimes.com",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUE3YklscE1RR3RDOTdhVXZjY1J2THpJRWYxSkJTVGZVYzZkeGFJdlBHWlN6d1liNkJxTlUwaTAwemJSbGtIeUFMMmttMkJJWDJuS25NLW9YeHFaUXhHRm1zOW9ZZDNvWExSQzdtTEZRMmxwZE53SW01R1ZySXJoLUkzbk4wN2E3R3FNdmg3RDZSLTFxcFBWQi1sR2VFZ1dwbFJpb2dlTGpxOUlQMjVpbzBUY25ab1JOblp5bUhQNmZhd3RnMmVDSV9fY0NtRjhXaWRWR0JJQ0VndFl0bVZUSg?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-12",
+      "topic": "Economy"
+    },
+    {
+      "id": "c85ce714c1cb4418a2d8",
+      "title": "Prime Minister expresses happiness on Dholavira’s recognition as Best Tourism Village 2026 by UNWTO",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348713",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "e9e4e60d9842fda37047",
+      "title": "Prime Minister addresses the Indian community in Toronto",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348667",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "773638f7e49f603bfcad",
+      "title": "Text of Prime Minister’s address to the Indian community in Canada",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348665",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "c434cac82b0fbb319ee1",
+      "title": "On ratification by State Legislatures and after assent of Hon’ble President, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026 becomes the Constitution(One Hundred and Seventh Amendment) Act, 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348852",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Governance"
+    },
+    {
+      "id": "04a3e5841988f991ad82",
+      "title": "SOILATHON 2026 Organised to Promote Soil Conservation and Sustainable Land Management",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348765",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Environment"
+    },
+    {
+      "id": "dcd88957a79a450deb77",
+      "title": "India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348685",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "429f85f6b814d762f846",
+      "title": "SIM binding directions to messaging app providers effective from 1.1.2027",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348812",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "8fe007f3ffe7a43cf705",
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah lays the foundation stones for the establishment of Rayam and Sakri Cooperative Sugar Mills in Darbhanga, Bihar, and inaugurates and launches several develop...",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348851",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "330be2b9de826e5f14da",
+      "title": "‘Kahani Bharat Ki – Gujarat Edition’ Opens to PMML",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348807",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "1918c1deba56e356a167",
+      "title": "Kashi Tamil Sangamam celebrates India's spirit of unity and shared civilisational heritage: Raksha Mantri",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348781",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "History"
+    },
+    {
+      "id": "008d2f333d6f41748a1d",
+      "title": "COMBINED GRADUATION PARADE AT AIR FORCE ACADEMY (AFA)",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348742",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "ecf08cc37f7bfd6da1d5",
+      "title": "Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348740",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "c4e7bf23cf677d7a79a6",
+      "title": "Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348848",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "f89f8b5617fd70e01ebc",
+      "title": "Union Minister for Finance & Corporate Affairs Smt. Nirmala Sitharaman chairs meeting to review performance of Public Sector Banks (PSBs) in Gangtok, Sikkim",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348779",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "253a431afe0baefd0d0b",
+      "title": "NLMC successfully concludes e-auction of its 12 residential properties in Chennai and Prayagraj",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348686",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "532ba149339d374341df",
+      "title": "Union Ministry of Health and Family Welfare celebrates India’s landmark achievement of lifting nearly 50 crore people out of poverty, highlight’s role of accessible and affordable healthcare",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348773",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "5b6eeaa3f868348db4b9",
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah presents the President’s Colour to Bihar Police in Patna",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348809",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "321d20fadf3f7134b180",
+      "title": "13th Meeting of the National Committee on Dam Safety (NCDS) held in New Delhi",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348690",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "4540affb395160d4f1d1",
+      "title": "Union Minister of State for Law and Justice Shri Arjun Ram Meghwal Inaugurates New State-of-the-Art Building of Income Tax Appellate Tribunal at Ahmedabad",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348763",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "71aeb1fee6e8ded7c068",
+      "title": "Union Minister of Minority Affairs Shri Kiren Rijiju extends warm greetings to all Zaireen for a safe, secure, and comfortable pilgrimage during the 815th Annual Urs",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348778",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "ba551eafe6742a116591",
+      "title": "Railway Minister Shri Ashwini Vaishnaw Felicitates Railway Personnel for Exemplary Work at the 71st Ati Vishisht Rail Seva Puraskar 2026 Ceremony in Jaipur",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348885",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "560ee76d84d09a05d474",
+      "title": "Shri Shivraj Singh Chouhan Announces Major Development Initiatives for the Northeast from Shillong; ₹2,509.75 Crore to Be Spent on Housing and Road Projects",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348750",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "59845b08673f27e6dc8c",
+      "title": "Union Minister Dr. Jitendra Singh Calls for Collective Effort to Combat India's Obesity Epidemic Through Futuristic Genetic, Molecular and Precision Strategies",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348827",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "ee1039563938e1c404fa",
+      "title": "India’s Alang Ship Recycling Yards Move Towards EU-Approved List, a First for non-OECD country",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348782",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "eeab47a5cb0f20217c54",
+      "title": "MoSJE Advances Vision of ‘Bhiksha Vritti Mukt Bharat’ with Focus on Making Delhi Begging-Free",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348875",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "4dbcb27e9bbde466b425",
+      "title": "From Financial Challenges To Academic Excellence And Social Empowerment",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348829",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "414ac7284c90bcc087cb",
+      "title": "SAMVAAD: Union Textiles Minister Shri Giriraj Singh and Minister of State Shri Pabitra Margherita Interact with Shilp Didis, Women Artisans and Start-ups at The Kunj",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348860",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "c0c8820537bce7b0ac8d",
+      "title": "National Tribal Food Festival Begins in Ooty, Nilgiris",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348842",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "7acee80d0b5366889972",
+      "title": "Delimitation and Women Reservation",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348833",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "d1c9bf45f28de8ed99b7",
+      "title": "Towards Affordable Health Care for Families",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348661",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "53dc0cc26d9471fa25e3",
+      "title": "Union Minister Shri J.P. Nadda Leads Celebration of Historic Milestone of Uplifting Nearly 50 Crore Citizens Out of Poverty",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348836",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "b14671098d00478883f6",
+      "title": "President Murmu gives assent to Delimitation Bills, linked to women’s reservation",
+      "summary": "President Droupadi Murmu has given her assent to three acts linked to Delimitation and Women’s Reservation. These acts are the Constitution (107th Amendment) Act, 2026, the Delimitation Act, 2026 and the Union Territories Laws (Amendment) Act, 2026. The legislation provides for 33 per cent reservation for women in the Lok Sabha and State…",
+      "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Governance"
+    },
+    {
+      "id": "22414862e2e2cb304c88",
+      "title": "PM Modi departs for Ottawa to hold bilateral talks with his Canadian counterpart Mark Carney",
+      "summary": "Prime Minister Narendra Modi will be leaving for Ottawa today to hold bilateral talks in order to expand ties between the countries. The visit will also finalise the much-expected Comprehensive Economic Free Trade Agreement which targets Rs.4.5. lakh Crore bilateral trade in four years. India and Canada enjoy a 80 year long friendship…",
+      "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-canada-today-on-a-two-day-official-visit/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "9df439a0e10790724349",
+      "title": "India lifted nearly 50 cr citizens out of poverty over last 12 years , says J P Nadda",
+      "summary": "Chemicals and Fertilisers Minister J.P. Nadda said that India has lifted nearly 50 crore citizens out of poverty over the last 12 years is a historic milestone driven by cooperative federalism and collective efforts across the Centre and States. Mr Nadda said this while addressing a special celebratory event in New Delhi to commemorate…",
+      "url": "https://newsonair.gov.in/india-lifted-nearly-50-cr-citizens-out-of-poverty-over-last-12-years-says-j-p-nadda/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "62aaa3d5ebe934547e75",
+      "title": "Miami: PM Modi to participate in G20 Leaders’ Summit on invitation of President Trump",
+      "summary": "Prime Minister Narendra Modi will arrive in the beach city of Miami in the United States on the intervening night of 13th and 14th December IST in the fourth leg of his four-nation tour. During his three-day visit, he will participate in the 21st G20 Leaders’ Summit. Mr. Modi is visiting Miami at the […]",
+      "url": "https://newsonair.gov.in/miami-pm-modi-to-participate-in-g20-leaders-summit-on-invitation-of-president-trump/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "174d3ba819e5e2020760",
+      "title": "Soilathon creates awareness about importance of soil resources & conservation",
+      "summary": "Soil and Land Use Survey of India (SLUSI) today organised a SOILATHON in New Delhi, to create awareness about the importance of soil resources, promote soil conservation and encourage sustainable land-use practices through public participation. Addressing the event, Joint Secretary in the Ministry of Agriculture and Farmers’ Welfare,…",
+      "url": "https://newsonair.gov.in/soilathon-creates-awareness-about-importance-of-soil-resources-conservation/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Environment"
+    },
+    {
+      "id": "c85c38e8d7e1a9602f25",
+      "title": "Govt aims to make 100 cities across country free from begging by 2031: Union Minister Virender Kumar",
+      "summary": "Union Minister for Social Justice and Empowerment Dr Virender Kumar today said that the Government aims to make 100 cities across the country free from begging by 2031. Addressing the program titled Bhiksha Vritti Mukt Bharat: Advancing to a Bhiksha Vritti Mukt Delhi, the Minister called for collective efforts by the Centre, state…",
+      "url": "https://newsonair.gov.in/govt-aims-to-make-100-cities-across-country-free-from-begging-by-2031-union-minister-virender-kumar/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "16ab0336eb848f6e873d",
+      "title": "New Delhi and Ottawa sign several agreements, including skilled workers and student mobility pact",
+      "summary": "Ahead of Prime Minister Narendra Modi’s visit to Canada, both the countries have signed several agreements to strengthen bilateral cooperation in key areas. These include agreements aimed at facilitating the professional mobility of skilled workers and students, enhancing customs cooperation and promoting greater cooperation in food…",
+      "url": "https://newsonair.gov.in/india-canada-sign-several-agreements-to-strengthen-bilateral-cooperation-in-key-areas/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "f8da5572efa1a3430f76",
+      "title": "Union Home Minister Amit Shah presents President’s Colour to Bihar Police",
+      "summary": "Union Home Minister Amit Shah today presented the President’s Colour to the Bihar Police, making it the 18th state or Union Territory in the country to receive the prestigious honour. The ceremony was held at the Bihar Special Armed Police (BSAP)-5 premises on the outskirts of Patna, in the presence of Chief Minister Samrat Choudhary […]",
+      "url": "https://newsonair.gov.in/bihar-hm-amit-shah-to-participate-in-series-of-programmes-in-patna-darbhanga/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "fc9e67ea1b6f87ed8daf",
+      "title": "Kashi Tamil Sangamam 5.0 to conclude in Varanasi today",
+      "summary": "The 15-day Kashi Tamil Sangamam 5.0 will conclude today with a grand ceremony at Namo Ghat in Varanasi. Defence Minister Rajnath Singh will be the chief guest at the closing ceremony scheduled to begin at 3 PM. Union Education Minister Pralhad Joshi will also attend the event. The festival, which began on November 28, […]",
+      "url": "https://newsonair.gov.in/kashi-tamil-sangamam-5-0-to-conclude-in-varanasi-today/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "General studies"
+    },
+    {
+      "id": "180dd6e8cc9451f2dd04",
+      "title": "India hands over 5 elite Mithun bulls to Bhutan to strengthen scientific breeding & livestock development",
+      "summary": "India handed over five elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development in the Himalayan country. The handover follows a request from Bhutan’s Ministry of Agriculture and Livestock to support procuring quality Mithun bulls for its National Mithun Breeding Centre. The bulls will be used in…",
+      "url": "https://newsonair.gov.in/india-hands-over-five-elite-mithun-bulls-to-bhutan-to-strengthen-scientific-breeding-livestock-development/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Economy"
+    },
+    {
+      "id": "0b859e259ad5771711ca",
+      "title": "India’s Parliament Expansion Favors the BJP—but Won’t Decide 2029 Election - Council on Foreign Relations",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlMwNWxyRVZDcnlZSkJpbHR4TWQxUFIxTlZKc0xFMDZwa2JNOWV5Q1phZkxMTFo0MEptWlZCcUtHUVFEbktWaklVcUxMVmNJa2JUOGtZdjMzdk5OeUN2a0xNUHFtaGxWTU4zOTUxN0dvOVZQUWt3Q05hd3BTQTNXT2pYZFh1dGNVbmp2NWpFUDhZdG13U1RFRDgtcTJERGJTX3ZF?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Governance"
+    },
+    {
+      "id": "37173a83345733811fcf",
+      "title": "Why did Jawaharlal Nehru use five-year plans for India’s economy? - Britannica",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNTdiWUp1bU1xNER5bVhXZnBYeFFYQ2ZpM1VwUlNFc3FGeUg0d3JyY3FjZWVydE9oUzM2VnpoS1pOcTRHOUwzRWRVaXFVMmNTUnBlb2s4bThKVTVUYmJzQ2dBcjZPSTlxTUlBVkxqOXB6cU5rYjhkdEFMTnl3YXYtU2EwVllWZWl0TU1tOHlkcENmZDdPbkc3Qnk2S1huN3hkQ0E?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-12",
+      "topic": "Economy"
+    },
+    {
+      "id": "927be5d9b0cc30c18c57",
+      "title": "Powerful explosion at Serbian defence industry facility; 7 killed, over 1300 injured",
+      "summary": "A massive blast at a Serbian explosives factory has killed seven people and injured more than 1,300. The explosion took place in the early hours of today in the town of Baric, south-west of the capital Belgrade. Serbian authorities said the blast occurred at a facility of Prva Iskra-Namenska Proizvodnja company. Belgrade city manager […]",
+      "url": "https://newsonair.gov.in/powerful-explosion-at-serbian-defence-industry-facility-injures-atleast-300-people/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "ba62da60893d192317d5",
+      "title": "IGCC Celebrates Bharatiya Bhasha Diwas in Dhaka, Highlights India-Bangladesh Cultural Ties",
+      "summary": "The Indira Gandhi Cultural Centre (IGCC), High Commission of India, Dhaka, celebrated Bharatiya Bhasha Diwas on December 11, commemorating the birth anniversary of legendary poet and freedom fighter Mahakavi Subramania Bharati. Acting High Commissioner of India to Bangladesh, Shri Pawan Badhe, attended the event and highlighted the role…",
+      "url": "https://newsonair.gov.in/igcc-celebrates-bharatiya-bhasha-diwas-in-dhaka-highlights-india-bangladesh-cultural-ties/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "9dbea65674e50bbcb299",
+      "title": "Russian President agrees to ceasefire in Ukraine during New Year & Orthodox Christmas holidays",
+      "summary": "Russian President Vladimir Putin agrees to a ceasefire in Ukraine during the New Year and Orthodox Christmas holidays. Putin has agreed to a temporary ceasefire following a telephone conversation with US President Donald Trump. Trump, in a social media post, said the proposed truce would cover ’31st December to 2nd January’ and ‘6th to…",
+      "url": "https://newsonair.gov.in/russian-president-agrees-to-ceasefire-in-ukraine-during-new-year-orthodox-christmas-holidays/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "401c5a1754c1ce8c684d",
+      "title": "US says G20 Summit will focus on economic growth, energy security & emerging technologies",
+      "summary": "The US says the G20 Summit will focus on economic growth, energy security and emerging technologies. In a post on social media, the US Embassy in India said the G-20 Summit would prioritise three key areas: unleashing economic prosperity, ensuring affordable and secure energy supply chains, and promoting new technologies and innovation.…",
+      "url": "https://newsonair.gov.in/us-says-g20-summit-will-focus-on-economic-growth-energy-security-emerging-technologies/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "Economy"
+    },
+    {
+      "id": "4e05768c79fc6fc696b5",
+      "title": "Iran rejects US offer to help ease worsening medicine shortage",
+      "summary": "Iran has rejected a US offer to help ease its worsening medicine shortage, even as a flu outbreak puts increasing pressure on the country’s healthcare system. According to reports, the Trump administration had proposed arranging shipments of US-made medicines worth between 200 million and 300 million dollars, with funding support from…",
+      "url": "https://newsonair.gov.in/iran-rejects-us-offer-to-help-ease-worsening-medicine-shortage/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "80d25206e6e30cef7784",
+      "title": "Somali military helicopter crash kills 13 people in Baidoa",
+      "summary": "Somali military helicopter crash killed 13 people in Baidoa. The Somali Defence Ministry stated that all those on board were killed yesterday. The helicopter was carrying Somali National Army personnel to the capital, Mogadishu, from Baidoa. According to Somalia’s Civil Aviation Authority, the pilot reported an engine problem before air…",
+      "url": "https://newsonair.gov.in/somali-military-helicopter-crash-kills-13-people-in-baidoa/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "50879fb2fc1b06ca0da9",
+      "title": "European Commission approves inclusion of 2 Indian ship recycling facilities at Alang-Sosiya, Gujarat into European List of Ship Recycling Facilities",
+      "summary": "The European Commission has approved the inclusion of two Indian ship recycling facilities in Alang-Sosiya, Gujarat, in the European List of Ship Recycling Facilities. The EU Member States voted last night to back the European Commission’s proposal to add two ship recycling facilities in Alang-Sosiya to the European List of Ship…",
+      "url": "https://newsonair.gov.in/european-commission-approves-inclusion-of-2-indian-ship-recycling-facilities-at-alang-sosiya-gujarat-into-european-list-of-ship-recycling-facilities/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "International relations"
+    },
+    {
+      "id": "22d65a3529b82831bfc6",
+      "title": "US government raises minimum salary requirements for H1B visa workers",
+      "summary": "United States has announced a new rule that will significantly increase the minimum salary requirements for foreign workers hired under the H-1B and other employment-based visa programmes. The rule is expected to come into effect in February next year. US Department of Labour said a review of the existing wage formula found that…",
+      "url": "https://newsonair.gov.in/us-government-raises-minimum-salary-requirements-for-h1b-visa-workers/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-12",
+      "topic": "Economy"
+    },
     {
       "id": "3fb644b4be09f24944ac",
       "title": "Gujarat’s Dholavira named UN Best Tourism Village of 2026",
@@ -82,34 +602,14 @@
       "topic": "Governance"
     },
     {
-      "id": "f082aa4c88b8efe9e153",
-      "title": "Andhra Pradesh clears AM/NS India's slurry pipeline to cross rivers for Anakapalli steel plant - PropNewsTime",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3FXcFp4cExaVWoxWjUxa0VtRHJtMHZzdnF4a0xUVGpSU3FiY0ppcUJvQ2p1Zmw5U0l4NzBZS2xjazBSa2F6NzRJenVoRGtNUXRxTU43cFhmRzF0VGV3UW4zc3pVMUV2V2VIUkRiVlFLVGpYRl95T0hIQVBJWXF5RmZuOC1QV3Bmdkh1ekxxWTRQMF9qNzF3VHIwNWphYXpVTi0xcUlkMkdCaFU2RnEwbmUtZTNsc21KemxwNkFUUlZfNFI2T2xscXFCQzZaVzZ1TkJQRW5pcnlpZ01xeVFB?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "Geography"
-    },
-    {
-      "id": "f5f7e773e2d74cf91471",
+      "id": "7538236d9de7a65e5674",
       "title": "RECPDCL Tenders Transmission System for Renewable Energy in Andhra Pradesh - Mercomindia.com",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS09nYWpxSzN1SnlDbmtZZ0x6UmpWWW1fYVNpS2czeVkzejVfQmJZZGUzQmpvSkNnNDI3RjNwaFVNVjk2a2VxTjgtY0NXRXI0MEI3TDczV2dNSkU1cFJOeVdnMXMxa2pQU21yVEdITW1nRGtCaDltTXZLMXlXU0lUVlN2eXJGMjh0bGI5WlJLY3g0cFlnWkdFYXIzd2wzbmhXZVdrZA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZm4xNmZBd290eDNaODltNHg2Y3duQ21FQUpWeDktcXhlekxuakdKUm9fN25HR0pyYXJSSXVOMjFHRVhSNnhicEJWeksyT2NSOHlUYjVrbjFOT0dDQWxkVTNpdjNSckZodFRkNEZlRldyVE1Qb0NFaXkzcDU1Z3NscGNMeHJFQUZhN1BjdU45M3VmVVBuRjZhY2RXSjVXcW8?oc=5",
       "source": "Google News · Andhra Pradesh",
       "region": "Andhra Pradesh",
       "date": "2026-12-11",
       "topic": "Environment"
-    },
-    {
-      "id": "51f05d19bc85fe974998",
-      "title": "Naidu orders action plan to make Andhra Pradesh a green hydrogen hub ahead of second summit - The Hindu",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSU1FYTU1dWtsdnBTcEJET1hVcmpsZElwSWdibFh3dlM0M2liVUxEeDJmNlVqZHNWTXFyY29wNE9RZ0FyTzFlSEdzLW16a3FIT2lqOXpSRVVGLW9NSVlLTzh1d3N2MkxSbEQ1MURtOEdtUEowN25ITUppUHd5ek5pVjQ2V09PWGZBTlpZQnBROXlUa3ppQ1loVXdqZzRjY0YxVVpxSGJXQl84c1V3eHFXUnVmS19hTmVYVzF1T290ZnVNTWRmdUlyN0VvWmNPTUxxWE5sTGtHOC1YaGdnTkFhQjI4dldKMXp6NTkyclNMRWkzSDBtTkFTS9IB_wFBVV95cUxNZ0dIYXo4VVgzNmpKYVk3Sy1sVGY2RlF1VlBXU0V3eEt1TkNFSW5JbDRWQWI4NjZPZ1A4NGsxTUJVQ2ZaeFl2bml5WTlva3dMQ0lUeUJfNmdYUEVQUV9sSm1PYWp0eVVpMmdRSmNTb2FwRGtNdEt0Vy01M01lUnlOX1VHVjExVDRNQ0VEcDBYMFRLRHlSSGJuakJacWdKbDNBZTFiS3BQcUhDWDlya2RtUUlRUHlxclY1RFI5OGxDWW1iRHMyRXlHZE9ZQjgyTVVJNEo2bk5tdjlfcjJaWjhobzY3V08xOHZrZFdtQi1RbGhORGdOLWxHVzJ5eDhxbXc?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "International relations"
     },
     {
       "id": "91ee85dc08372277baaf",
@@ -120,6 +620,26 @@
       "region": "Andhra Pradesh",
       "date": "2026-12-11",
       "topic": "General studies"
+    },
+    {
+      "id": "f082aa4c88b8efe9e153",
+      "title": "Andhra Pradesh clears AM/NS India's slurry pipeline to cross rivers for Anakapalli steel plant - PropNewsTime",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3FXcFp4cExaVWoxWjUxa0VtRHJtMHZzdnF4a0xUVGpSU3FiY0ppcUJvQ2p1Zmw5U0l4NzBZS2xjazBSa2F6NzRJenVoRGtNUXRxTU43cFhmRzF0VGV3UW4zc3pVMUV2V2VIUkRiVlFLVGpYRl95T0hIQVBJWXF5RmZuOC1QV3Bmdkh1ekxxWTRQMF9qNzF3VHIwNWphYXpVTi0xcUlkMkdCaFU2RnEwbmUtZTNsc21KemxwNkFUUlZfNFI2T2xscXFCQzZaVzZ1TkJQRW5pcnlpZ01xeVFB?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-11",
+      "topic": "Geography"
+    },
+    {
+      "id": "51f05d19bc85fe974998",
+      "title": "Naidu orders action plan to make Andhra Pradesh a green hydrogen hub ahead of second summit - The Hindu",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSU1FYTU1dWtsdnBTcEJET1hVcmpsZElwSWdibFh3dlM0M2liVUxEeDJmNlVqZHNWTXFyY29wNE9RZ0FyTzFlSEdzLW16a3FIT2lqOXpSRVVGLW9NSVlLTzh1d3N2MkxSbEQ1MURtOEdtUEowN25ITUppUHd5ek5pVjQ2V09PWGZBTlpZQnBROXlUa3ppQ1loVXdqZzRjY0YxVVpxSGJXQl84c1V3eHFXUnVmS19hTmVYVzF1T290ZnVNTWRmdUlyN0VvWmNPTUxxWE5sTGtHOC1YaGdnTkFhQjI4dldKMXp6NTkyclNMRWkzSDBtTkFTS9IB_wFBVV95cUxNZ0dIYXo4VVgzNmpKYVk3Sy1sVGY2RlF1VlBXU0V3eEt1TkNFSW5JbDRWQWI4NjZPZ1A4NGsxTUJVQ2ZaeFl2bml5WTlva3dMQ0lUeUJfNmdYUEVQUV9sSm1PYWp0eVVpMmdRSmNTb2FwRGtNdEt0Vy01M01lUnlOX1VHVjExVDRNQ0VEcDBYMFRLRHlSSGJuakJacWdKbDNBZTFiS3BQcUhDWDlya2RtUUlRUHlxclY1RFI5OGxDWW1iRHMyRXlHZE9ZQjgyTVVJNEo2bk5tdjlfcjJaWjhobzY3V08xOHZrZFdtQi1RbGhORGdOLWxHVzJ5eDhxbXc?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-11",
+      "topic": "International relations"
     },
     {
       "id": "09f7a051b4aa79ef903f",
@@ -210,6 +730,26 @@
       "region": "India",
       "date": "2026-12-11",
       "topic": "General studies"
+    },
+    {
+      "id": "f86b2f4566a3dfc7afdc",
+      "title": "Parliament Expands in India’s Shrunken Democracy - Toda Peace Institute",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaG8tNm0yUlBTVTFSNDJpd0o4bC1kY0pycHZDeXI5TWs3dlpta2w2ZEFYQ1ZpOUpsVzBhLVlJakpHYzlhVmxpd3BkTzJVUXZ5Nk1UU05QX0RJWGswLTZ5NzdGY3NXWHN2WERRZWRTUjhYN2c0aWEwb3E3M01QSGpyMFNlOGhKVGl4VEVUWjRlRFNNRGxBSWZLVkNlLXpBZzdrQ0M2YTVUSQ?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-11",
+      "topic": "Governance"
+    },
+    {
+      "id": "c8f08c1a69b63e111887",
+      "title": "On Rahul Gandhi's 'Indian Economy' Remark, BJP Cites Telangana Example - NDTV",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDFJXzhsd0JOYjZFUnhwQ3dCZVRvWEN3MGFyaUpkNVVSWmh3N2tnbUd3dUJ1VDJfVldnZ0EyMXFVcVBKUmNpYmpIXzBSb19tYl9SR3ExZXhMRkdNUTEwbGtJRFB2U05qcUdELXF6ZWdhR3FwcXVXdHFBa0czbURtci1ac0VicXh2SWVwNkNGSDk5OEMwcmdMWDZBVlhmZUVRdmllRzEwdTFPUlA4YzRuTWdhWVdBM1V4OUxN0gHDAUFVX3lxTE5yY1VxSzA1UGtVbFZpV19sUzBYOXFzNlNlbjdUX3lKaXh3cHVsSU1uQnhrUW9TemQtWWhJWUo1alk4NW9JYW9xaGNuaFJnNERPazNHdHZvTDJFSFdxX0tVbmZFQ0JKV0xzcEoxclcwN1RmOGF3cjl4anZzU2VJZlNvSktnMzdOUkVXVHJ0QW9SR2FzWlNCTHY4US1udnd5WnVuRFJpYUNBYjNBVFJpQTQ3MDkwT1RRT1NvMlh5UG54U2RFTQ?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-11",
+      "topic": "Economy"
     },
     {
       "id": "a03bbc3297df814edef6",
@@ -522,24 +1062,24 @@
       "topic": "Governance"
     },
     {
-      "id": "f86b2f4566a3dfc7afdc",
-      "title": "Parliament Expands in India’s Shrunken Democracy - Toda Peace Institute",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaG8tNm0yUlBTVTFSNDJpd0o4bC1kY0pycHZDeXI5TWs3dlpta2w2ZEFYQ1ZpOUpsVzBhLVlJakpHYzlhVmxpd3BkTzJVUXZ5Nk1UU05QX0RJWGswLTZ5NzdGY3NXWHN2WERRZWRTUjhYN2c0aWEwb3E3M01QSGpyMFNlOGhKVGl4VEVUWjRlRFNNRGxBSWZLVkNlLXpBZzdrQ0M2YTVUSQ?oc=5",
-      "source": "Google News · India",
-      "region": "India",
+      "id": "52c0696686d8a1492432",
+      "title": "Cyclone Kanni weakens; Maldives to resume suspended flights gradually",
+      "summary": "Cyclone Kaani, which recently passed directly over the Maldives, has now moved away from the island nation. The storm has weakened, with the weather alert downgraded and no casualties reported so far. However, several islands have suffered property damage. Cyclone Kaani began weakening around 11 this morning. It is expected to become a…",
+      "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/",
+      "source": "Akashvani · International",
+      "region": "World",
       "date": "2026-12-11",
-      "topic": "Governance"
+      "topic": "Geography"
     },
     {
-      "id": "c8f08c1a69b63e111887",
-      "title": "On Rahul Gandhi's 'Indian Economy' Remark, BJP Cites Telangana Example - NDTV",
+      "id": "2ec9389cf6fd97d0b90d",
+      "title": "Report: 'Super' El Niño Shows How Climate Will Shape the Future of Trade - SupplyChainBrain",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDFJXzhsd0JOYjZFUnhwQ3dCZVRvWEN3MGFyaUpkNVVSWmh3N2tnbUd3dUJ1VDJfVldnZ0EyMXFVcVBKUmNpYmpIXzBSb19tYl9SR3ExZXhMRkdNUTEwbGtJRFB2U05qcUdELXF6ZWdhR3FwcXVXdHFBa0czbURtci1ac0VicXh2SWVwNkNGSDk5OEMwcmdMWDZBVlhmZUVRdmllRzEwdTFPUlA4YzRuTWdhWVdBM1V4OUxN0gHDAUFVX3lxTE5yY1VxSzA1UGtVbFZpV19sUzBYOXFzNlNlbjdUX3lKaXh3cHVsSU1uQnhrUW9TemQtWWhJWUo1alk4NW9JYW9xaGNuaFJnNERPazNHdHZvTDJFSFdxX0tVbmZFQ0JKV0xzcEoxclcwN1RmOGF3cjl4anZzU2VJZlNvSktnMzdOUkVXVHJ0QW9SR2FzWlNCTHY4US1udnd5WnVuRFJpYUNBYjNBVFJpQTQ3MDkwT1RRT1NvMlh5UG54U2RFTQ?oc=5",
-      "source": "Google News · India",
-      "region": "India",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMGtwQnVld2tCRU9PVnpnazkzanNsU2FFZmc4dUxjQjhmZWE2VFd2Tkp5VmR1WFNyUUNoTnEyTVYwVDI1cjBJdUtsM09XeTZjTWVhYmR2Qll6bmhjYzRJTEhrQnluQ1g2WmM2eUhSd201X0x6a1ZlSmp0WmV2aW56cVBqYmtvc2x5NlJkLTRmcWZ6LVZGNldnbVBsVUlncHEydDRlMHR6RTFGT0xXUm1lNXlnc0Y4QXBLaUstNFlFemQyQTdGczItVTAzWHhPSzdGOU9pODdWZWYxZEpTQjc0MzhDSGxoSlhrc2xwb1p3eUFuU3lGNG00WnFBczkydjhXMU5kQjlyWU4?oc=5",
+      "source": "Google News · World",
+      "region": "World",
       "date": "2026-12-11",
-      "topic": "Economy"
+      "topic": "Environment"
     },
     {
       "id": "2448d5599115a16deeec",
@@ -612,436 +1152,6 @@
       "topic": "General studies"
     },
     {
-      "id": "c405da6bec21a05f109f",
-      "title": "Prime Minister pays tribute to Shri C. Rajagopalachari",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347802",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "3738c07dbf38a2882cc4",
-      "title": "Prime Minister shares Sanskrit Subhashitam emphasizing on righteousness, selflessness and duty",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347801",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "6904920a025985f6b60a",
-      "title": "Prime Minister's Departure Statement",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347800",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "1468a7de539d5dabeb45",
-      "title": "11th World Ayurveda Congress and National Arogya Expo inaugurated in Bhubaneswar, Odisha",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347877",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "3199109f98d3d67c54c6",
-      "title": "DEPARTMENT OF ATOMIC ENERGY (DAE) YEAR-END REVIEW 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347810",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "0212c7f3cb64d95db5e1",
-      "title": "General Elections to Legislative Assemblies 2027: ECI begins Poll-Preparedness Review with Manipur",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347982",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "56ae7da4070882c14305",
-      "title": "Union Minister Shri Nitin Gadkari addresses the 6th Edition of Rural Voice Agriculture Conclave & Awards 2026; calls for Technology-Led Transformation of Agriculture, Lower Production Costs and Higher Farmers’ Income",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347875",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Science"
-    },
-    {
-      "id": "d2cf8717165a9c3e2fca",
-      "title": "From Disease Surveillance to Predictive Analytics: ICAR-NIVEDI Shares India's Expertise with Kenyan Delegation",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347805",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "c3394388157db5ca3e97",
-      "title": "GeM Organises Seller Samvad to Strengthen Stakeholder Engagement and Improve Platform Efficiency",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347910",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "06f3224b2d8bf04a80de",
-      "title": "Commerce and Industry Minister Shri Piyush Goyal Highlights Rajasthan’s Heritage, Development and the Contribution of Rajasthan’s Diaspora at Pravasi Rajasthani Divas 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347843",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "History"
-    },
-    {
-      "id": "0c9f01fa6ab8dbb377cf",
-      "title": "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347930",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "ae54ebb71a80890c1fef",
-      "title": "TRAI Assesses Mobile Network Quality across Pali City & Surrounding Areas and Jaipur to Jodhpur Rail Route in Rajasthan",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347836",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "80519460676f3343294b",
-      "title": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347880",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "5463691e7e363213efe9",
-      "title": "Union Minister Jyotiraditya M. Scindia Chairs Parliamentary Consultative Committee Meeting on Schemes of NEC (SoNEC)",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347984",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Governance"
-    },
-    {
-      "id": "e56ac0400755f454432b",
-      "title": "Union Education Minister, Shri Pralhad Joshi Launches Civic Behaviour and Cleanliness Programme for Kendriya Vidyalaya Sangathan (KVS)",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347981",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "90a9cab962dca97bd2a7",
-      "title": "Day 13 of Kashi Tamil Sangamam 5.0 – Batch 6 delegates comprising women visit spiritual sites in Prayagraj",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347935",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "7011b4e68b99b0a58aae",
-      "title": "Bharatiya Bhasha Utsav to be observed on Dec 11, 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347851",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "f1dbf06dba68aa20c917",
-      "title": "Cabinet approves India’s ratification of the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ...",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347874",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Environment"
-    },
-    {
-      "id": "d11cfa46eee717452da5",
-      "title": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347914",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Economy"
-    },
-    {
-      "id": "ee2f5c301af71dabfea6",
-      "title": "NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in New Delhi",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347826",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "87f2351d0e1211a8cb1d",
-      "title": "In a major crackdown on cybercrime, MHA’s I4C, in coordination with state police forces, carried out action at 38 locations in 8 states, says Union Home Minister and Minister of Cooperation",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347847",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "be4f3a945ec6c600fc60",
-      "title": "EPFO Launches Non-Compliance Alert Response portal: Employers Can Now Respond Online to Non-Compliance alert/nudges",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347883",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "c57ca4bf8d4d2fc1ca33",
-      "title": "Shri Satish Chandra Dubey Launches National Core Repository Programme and Focused Exploration Initiatives at National Conference on Mineral Exploration and Innovation",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347881",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "79ef44e9b283801380c5",
-      "title": "Nearly 50 crore Indians move out of poverty in 12 years: New & Renewable Energy Minister",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347804",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Environment"
-    },
-    {
-      "id": "67c13f2e0c5d44f860a7",
-      "title": "Ministry of Panchayati Raj Holds Second Regional Workshop in Kolkata to Facilitate Effective Implementation of 16th Finance Commission Recommendations for Rural Local Bodies",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347886",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "2fe692600967131e5c1e",
-      "title": "Launch of the India-U.S Energy Security Partnership",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2348000",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "e9b4f8d205b175877627",
-      "title": "Indian Railways Approves Development of LTT Coaching Terminus in Mumbai at a Cost of ₹468 Crore",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347861",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "715e0f8d4d182dc9ee97",
-      "title": "AcSIR’s Industry-Linked iPhD Programme to Transform Scientists into ‘Sciencepreneurs’, says Dr. Jitendra Singh",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347855",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "59b782e075a11428c050",
-      "title": "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347838",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Geography"
-    },
-    {
-      "id": "63508e07fee4dec7911d",
-      "title": "Ministry of Skill Development and Entrepreneurship Launches MSME Group Training Model Pilot to Strengthen Apprenticeship Ecosystem",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347850",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "14d9443793153c4099bd",
-      "title": "Nation Takes Collective Pledge for a Drug-Free India on First ‘Nasha Mukti Sankalp Diwas’; 10th of Every Month to Be Observed as ‘Nasha Mukti Sankalp Diwas’ Across The Country",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347897",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "acbd646d0ef12b3c3411",
-      "title": "Additional Secretary, Department of Social Justice and Empowerment, Reviews Development Works and Public Facilities During Visit to Belagavi",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347835",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "bfcd683d12d66aaa773f",
-      "title": "Union Minister Smt. Annpurna Devi launches MAITRI Portal for mediation process for children affected by cross-border parental disputes",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347868",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "99c93d890047f9bf4dfb",
-      "title": "Hon’ble MoS, Women and Child Development, Smt. Savitri Thakur Chairs Review Meeting with Five Union Territories",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347856",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "a61493c62a9765579f99",
-      "title": "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347893",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "f853044cb5e2917ad0a6",
-      "title": "Sagarmala 2.0: Steering India’s Next Maritime Leap",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347867",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "488b0fae2fcf8e25f227",
-      "title": "NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2347908",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Environment"
-    },
-    {
-      "id": "b45f5e6ebe4cc20f81ad",
-      "title": "FM Nirmala Sitharaman, UK Chancellor co-chair 14th India-UK Economic and Financial Dialogue",
-      "summary": "Finance Minister Nirmala Sitharaman and UK Chancellor of the Exchequer John Healey today co-chaired the 14th India-UK Economic and Financial Dialogue in New Delhi. Briefing the media after the Dialogue, Ms Sitharaman said the Dialogue, held today, provided an opportunity to exchange perspectives on the evolving global and domestic…",
-      "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-uk-chancellor-co-chair-14th-india-uk-economic-and-financial-dialogue/",
-      "source": "Akashvani · National",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Economy"
-    },
-    {
-      "id": "2b7d4925b68d2f545f5c",
-      "title": "Union Cabinet approves ratification of BBNJ Agreement",
-      "summary": "The Union Cabinet has approved ratification of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement. The Agreement is also known as the High Seas Treaty, aimed at conserving and ensuring the sustainable use of marine biodiversity in areas beyond national jurisdiction. The agreement is an international legally binding instrument…",
-      "url": "https://newsonair.gov.in/union-cabinet-approves-ratification-of-bbnj-agreement/",
-      "source": "Akashvani · National",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Governance"
-    },
-    {
-      "id": "b21f049fd13fc57bfadd",
-      "title": "PM Modi to arrive in Prague on historic visit",
-      "summary": "Prime Minister Narendra Modi will arrive in Prague this evening on a historic visit. It will be the first visit by an Indian Prime Minister to the Czech Republic since the country came into being in 1993. The Czech capital is the first stop of a four-nation tour that will also take Mr Modi to […]",
-      "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-prague-on-historic-visit/",
-      "source": "Akashvani · National",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "eee82603ac23c94bf9c4",
-      "title": "ED conducts search operations at five premises in Haldwani and Dehradun over alleged illegal occupation of govt land",
-      "summary": "The Directorate of Enforcement (ED) has conducted search operations at five premises in Haldwani and Dehradun in connection with the alleged illegal occupation, sale and letting out of Government Nazul land in Haldwani, locally known as Malik Ka Bagicha. The case involves Abdul Malik, his family members and other associated persons. The…",
-      "url": "https://newsonair.gov.in/ed-conducts-search-operations-at-five-premises-in-haldwani-and-dehradun-over-alleged-illegal-occupation-of-govt-land/",
-      "source": "Akashvani · National",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "General studies"
-    },
-    {
-      "id": "399b293cb6f9629daa28",
-      "title": "Prime Ministers’ Museum and Library organizing Kahani Bharat Ki at Teen Murti Bhawan in New Delhi",
-      "summary": "The Prime Ministers’ Museum and Library is organizing Kahani Bharat Ki at Teen Murti Bhawan in New Delhi to promote and create awareness about the rich cultural heritage of the diverse states of India among the public. It will also create a vibrant platform for cultural exchange for citizens. It is planned to periodically organize […]",
-      "url": "https://newsonair.gov.in/prime-ministers-museum-and-library-organizing-kahani-bharat-ki-at-teen-murti-bhawan-in-new-delhi/",
-      "source": "Akashvani · National",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "History"
-    },
-    {
-      "id": "b0d033c7c396324d570a",
-      "title": "NITI Aayog releases 10th edition of Q2 Trade Watch report for FY 2026-27",
-      "summary": "NITI Aayog today released a report titled the 10th edition of NITI Aayog’s Trade Watch Quarterly for the July-September quarter (Q2) of the financial year 2026-27 in New Delhi. The report highlights India’s resilient trade performance, with exports registering stronger growth than imports during the quarter. According to the report,…",
-      "url": "https://newsonair.gov.in/niti-aayog-releases-10th-edition-of-q2-trade-watch-report-for-fy-2026-27/",
-      "source": "Akashvani · National",
-      "region": "India",
-      "date": "2026-12-10",
-      "topic": "Economy"
-    },
-    {
       "id": "50d69ee8efe9e016ff7f",
       "title": "L20 Summit calls for worker-centred governance of AI - International Trade Union Confederation",
       "summary": "",
@@ -1056,6 +1166,16 @@
       "title": "Global order undergoing significant changes amid volatility, uncertainty: Jaishankar - DD News",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdzB4Y0VtU0w5NXdZRkY3N1VDandHN3lIT2JFUDdYVjBZUjU2dHBjR2NFc05fZm9NREItZi1KLU9GWHlWaTZwbV9pOVNzNmFxbXFrazFkekNXeFdnYVhHWFFNSUxkQmR3Vzh0eXR6eFAzNHZNUjRDTWRXZVItYlNsV3hNZXR0bEQyVUZhbDNMTWs4Sk9uUWVxQVVLSEcybjZBWFd3cFNuY0hZMGtX?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-10",
+      "topic": "International relations"
+    },
+    {
+      "id": "c69cd99fdfc87c295243",
+      "title": "Indo-Pacific - Britannica",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01NGViNGpsTjZmT0RGSEJRS3psX284cXdFd3dvU05uYm5BUHBwWWVxVU9Zc2R4N2YtTWkzZmk0WDZWR0hDNDJ0WXRGTG9CQlNJZTh6QnFFNF8?oc=5",
       "source": "Google News · World",
       "region": "World",
       "date": "2026-12-10",
@@ -1182,10 +1302,10 @@
       "topic": "General studies"
     },
     {
-      "id": "4863f87e935a92b50633",
-      "title": "Andhra Pradesh clears ₹5,194 crore Steel Exchange India plant in Vizianagaram - Maritime Gateway",
+      "id": "bfbedc7fc35ce9af1b52",
+      "title": "Andhra Pradesh CM Directs Officials to Strengthen Nipah Precautions After Telangana Cases - Voice of Healthcare",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ05rLU9HejE3RFByV05YYlU1bS1BbURBNVBqMG1VWlhSWEl2NV9TTUFweF9ZTVZTQUU2VV9ia1ZVYWdjdFhGeExWN0otR0hHYVg2MDFVcGF3Y05ISkZPTnlQaEdONGJILWpCSTJjZ0wxSklZLTJQS3EwU3RNeEtZV2E4aGk4Y3M2OVh3UjVZR3hnOW5UbnNjVGNiRndBYVFFZVJEOEJuY0tfYWdUeUhpajVIMVJ2TDRT?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFU2OXNndERnZzBLQkVjQXhHUlNfTDVzU3FVRnFwZjFmczdqN1NzRnM2ZGNSZnl4dmNQbnhtSzFlRmJ2c3V5SXNPa0ZlWXdiSjJqdzYtT0FWcFNlckZUNWxLQUo5X1k3NzltVk90WXpIV3Z3X28xSHg0RmhtaUtmT1pFdTBGSkFqb3I2cnBEcw?oc=5",
       "source": "Google News · Andhra Pradesh",
       "region": "Andhra Pradesh",
       "date": "2026-12-09",
@@ -1202,14 +1322,14 @@
       "topic": "General studies"
     },
     {
-      "id": "25e7866b3cff0ca6b7d8",
-      "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation - Mongabay",
+      "id": "4863f87e935a92b50633",
+      "title": "Andhra Pradesh clears ₹5,194 crore Steel Exchange India plant in Vizianagaram - Maritime Gateway",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkd6SklSSGRlWUhwU2ozUzV3RE5FdmxjNTBzY1dRODNIRy1qTy1BMV96ZnhkRFBZNzhaMXFKLXVNYjVockhnRzNscElNVjhNazJ3bWs4clVDQktjVVRHcVg3VXNDNjlFNXE3NFFqYldiU2pDWnRiYWZ1NVdXeUM1ZS15ZHJqSmh2cTJzWFBCc3dvT25sbmEzakhhTUVOTzcyamp0U01qeVkyWG45RFBqSlBfWFp1emQxMjM3SVRuaXNGdUw5UloxSWhn0gHPAUFVX3lxTE5RYXhKeVZpakZUckc3RzBpNUM5U2VkNW9qUnR0eGJLMG9fNTlERFk2MlpKdVc1OEFMUUVPaC16UHVhcFRSMnlLXzBMX01YT3h2alB1RGl6dFJjbjc5eDRNbkRyMkJ6cTFfWmhRaUhsWmZ6ekhpQlhpYXQxeEF4aHE3ZXhJb00wSXMwZUZlYUJTR0J0VzlDSGdvTHY0T0RIU0ZWYnBiamk4OEMwLWFuWnFHTXB0VEpRN1N0Z1pqSmlhUUdNaDdpM3g0bUpjajlJcw?oc=5",
-      "source": "Google News · World",
-      "region": "World",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ05rLU9HejE3RFByV05YYlU1bS1BbURBNVBqMG1VWlhSWEl2NV9TTUFweF9ZTVZTQUU2VV9ia1ZVYWdjdFhGeExWN0otR0hHYVg2MDFVcGF3Y05ISkZPTnlQaEdONGJILWpCSTJjZ0wxSklZLTJQS3EwU3RNeEtZV2E4aGk4Y3M2OVh3UjVZR3hnOW5UbnNjVGNiRndBYVFFZVJEOEJuY0tfYWdUeUhpajVIMVJ2TDRT?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
       "date": "2026-12-09",
-      "topic": "Environment"
+      "topic": "General studies"
     },
     {
       "id": "10b1bc0119bb92dd18f4",
@@ -1220,6 +1340,16 @@
       "region": "World",
       "date": "2026-12-09",
       "topic": "International relations"
+    },
+    {
+      "id": "25e7866b3cff0ca6b7d8",
+      "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation - Mongabay",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkd6SklSSGRlWUhwU2ozUzV3RE5FdmxjNTBzY1dRODNIRy1qTy1BMV96ZnhkRFBZNzhaMXFKLXVNYjVockhnRzNscElNVjhNazJ3bWs4clVDQktjVVRHcVg3VXNDNjlFNXE3NFFqYldiU2pDWnRiYWZ1NVdXeUM1ZS15ZHJqSmh2cTJzWFBCc3dvT25sbmEzakhhTUVOTzcyamp0U01qeVkyWG45RFBqSlBfWFp1emQxMjM3SVRuaXNGdUw5UloxSWhn0gHPAUFVX3lxTE5RYXhKeVZpakZUckc3RzBpNUM5U2VkNW9qUnR0eGJLMG9fNTlERFk2MlpKdVc1OEFMUUVPaC16UHVhcFRSMnlLXzBMX01YT3h2alB1RGl6dFJjbjc5eDRNbkRyMkJ6cTFfWmhRaUhsWmZ6ekhpQlhpYXQxeEF4aHE3ZXhJb00wSXMwZUZlYUJTR0J0VzlDSGdvTHY0T0RIU0ZWYnBiamk4OEMwLWFuWnFHTXB0VEpRN1N0Z1pqSmlhUUdNaDdpM3g0bUpjajlJcw?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-09",
+      "topic": "Environment"
     },
     {
       "id": "71673644041d507c7003",
@@ -1362,10 +1492,20 @@
       "topic": "General studies"
     },
     {
-      "id": "c41e79919079f64b3730",
+      "id": "78b63d2c2acd34909c8d",
+      "title": "Telangana, Andhra Pradesh agree to release 4.40 TMC water each - Hyderabad Mail",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXE4WnpZMHFtY19mVFAtbDd3ZjU4emQxNGxXUUFqaTgzMHNfTGtaNnhyRUFSaVpNYmgxX3VqdXNzeGh2eTFpcjhBSWZPN1ZpLWlJaWxURGxzSHBVemVBbXdGT1hIU0RPLVVnMU9XQ3pOaldvRDVtU3hkVmFUV0NfeThUZFNoV1BjQm1XWlpKUU9tZw?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-08",
+      "topic": "General studies"
+    },
+    {
+      "id": "9bea13aa488aa708641f",
       "title": "Andhra Pradesh Stone Fest-2026 to be held in Visakhapatnam from December 10 to 13 - The Hindu",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3dBZ0pKbXdVWTZEOHZmak80ZEp1R1BTMFNhdW1pUndZTnBzNWo2cjZGazUtNVJZZ25NYlR0eGdDWUZHRDA3ekJyQ2ZmTjFBOFZoQndaTFNsUnhuandzdjV1VjBRSDN4T0l4WDdvZHlpSzRpcURJMTBnaGtmc3ZYRE5IS2FKa0VMNDJrOVZ0NDBDN1R5ZTFLa1RHRXo3cm5TQlAza1Foa1BHeWhqXzR5aHUteTlaV3RxZGFQQmV3OVl1Yi1pQm5uRGYxUnprZGc3QjdTZFljd0FtNXczTHZvc0JXMmpyQ2QzRGg0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3dBZ0pKbXdVWTZEOHZmak80ZEp1R1BTMFNhdW1pUndZTnBzNWo2cjZGazUtNVJZZ25NYlR0eGdDWUZHRDA3ekJyQ2ZmTjFBOFZoQndaTFNsUnhuandzdjV1VjBRSDN4T0l4WDdvZHlpSzRpcURJMTBnaGtmc3ZYRE5IS2FKa0VMNDJrOVZ0NDBDN1R5ZTFLa1RHRXo3cm5TQlAza1Foa1BHeWhqXzR5aHUteTlaV3RxZGFQQmV3OVl1Yi1pQm5uRGYxUnprZGc3QjdTZFljd0FtNXczTHZvc0JXMmpyQ2QzRGg00gHyAUFVX3lxTE1ZcEtzTVJDMlF3VTU3V2h5RXhlS2c4bHZ5Z0pISkd3NE9CX1lmSElaeDA5WFZwMXB6ZnU3VUEtcFVSNENPZ3BxTmNaQTZPMEg4V1dlWjk1blRhQm5DakwtZm9JZ01BLXdRXzRmU2sycG5EMVVVVGg5VWI1NnRxanlWZ3Q1MDJwdXAzRzgzMWpvT01MSldMQU40X2ZnMVJ4Q3JtLUJ2NEhwTngyMDNxSzJqUENiSnZ1RVZsWGZxa1hIS05XVTM1cWNOS21ncDhoalAzX2lEWm9Gb0ZoQUliMEZxLVJJUjVhQlpXY0xJMDdYZkN3?oc=5",
       "source": "Google News · Andhra Pradesh",
       "region": "Andhra Pradesh",
       "date": "2026-12-08",
@@ -1376,16 +1516,6 @@
       "title": "Andhra Pradesh - Britannica",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84Mm5zMDF4MnlaZTRtVkZwMWV0Yk80ckROY1YxT0NEX0NIcFFuR1M1TW5EZ0FjUnZBUmtmVjBTck9Xazl6NS01MVZ6TVhOWkpEdnA2U2J6X3NIUVE?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-08",
-      "topic": "General studies"
-    },
-    {
-      "id": "78b63d2c2acd34909c8d",
-      "title": "Telangana, Andhra Pradesh agree to release 4.40 TMC water each - Hyderabad Mail",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXE4WnpZMHFtY19mVFAtbDd3ZjU4emQxNGxXUUFqaTgzMHNfTGtaNnhyRUFSaVpNYmgxX3VqdXNzeGh2eTFpcjhBSWZPN1ZpLWlJaWxURGxzSHBVemVBbXdGT1hIU0RPLVVnMU9XQ3pOaldvRDVtU3hkVmFUV0NfeThUZFNoV1BjQm1XWlpKUU9tZw?oc=5",
       "source": "Google News · Andhra Pradesh",
       "region": "Andhra Pradesh",
       "date": "2026-12-08",
@@ -2192,116 +2322,6 @@
       "topic": "Environment"
     },
     {
-      "id": "7727d8f068d785906589",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights - BBC",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5abkFWdTh1RVFYZGV0TUlyWXBycTFFR0U5Nnl0THVqUUxfeHF4QjZxekltTEg5N3YxRVN1cnZ2NGpfdThwTGZmVEJPdVRFdUNyQTBDU0J4U0lXUE0?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "f191d02bde77bbc0bfce",
-      "title": "OpenAI and Airbus among industry leaders set to attend Global Summit - The New Indian Express",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFdyazdpT3hmV2FhWDRHR2ZHcFVDMXVQYXlObHpMVTN5SzFHbHNVNGczRzdMSjBROS1OOEpFZ21hbXJfdWRuNTRuMzRTelNkZHZiMXpBWEJQVmEyS3BTMzdmNUNzZlJWQ3NMRGF5dUxnVEFRUjl0MjdPcFlPc0pNZnk1a2xnSFd0ZUpQOExLd1VkbXpTcHVGZzIwMGVXZnE2YzZ1Q2NWZF9SdTJBV2xzMVI0bmdVbHc5dDlBbl8wOXU1MUpEaGFTR1pn0gHXAUFVX3lxTFBFMnlUYklLR2doRXFSQWM5LUxYUTh3QW1HaDUzQUZRQThYUkRUdUVpRGk3Y3hNMnVvMno1b0lfc0UzbVRIUTNiWE5hZGFwNVpvX3NISUxIMGNkUTh4eDRKSHBmcXpDaDduMGtIemgzUTFRcXZTODlFSk1ZVzZmYS10ZGJFYmdCTFlCdWdKbEFEc0xUYjFLQWtvV2c3SmNISkM2WG4wd21jRFdsUXZGMWVOMlZub3ZKR05QYXloOVJ3X2Nqc2xGY3FCRWowLW1WMERVZ1didzBB?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "cee29eaeff9fd0060354",
-      "title": "flydubai resumes flights to Israel days after September cockpit incident",
-      "summary": "Dubai-based airline flydubai has resumed flights to Israel, restoring its operations between Dubai and Tel Aviv after a suspension following the September 30 cockpit incident. The resumption marks a return to regular air services. The first flight, FZ1081, reportedly landed at Ben Gurion International Airport at around 1.40 pm local time…",
-      "url": "https://newsonair.gov.in/flydubai-resumes-flights-to-israel-days-after-september-cockpit-incident/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "69c5e509fb09480ed5bb",
-      "title": "India and Nepal discuss practical ways to take forward multifaceted economic partnership",
-      "summary": "India and Nepal have explored ways to further strengthen bilateral trade and investment cooperation through greater engagement between businesses of the two countries. Indian Ambassador to Nepal Sudhakar Dalela held an interactive session with the Executive Committee members of the Nepal-India Chamber of Commerce and Industry (NICCI) in…",
-      "url": "https://newsonair.gov.in/india-and-nepal-discuss-practical-ways-to-take-forward-multifaceted-economic-partnership/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "Economy"
-    },
-    {
-      "id": "e6e663c3a5ec1fa38133",
-      "title": "Sweden expresses desire to continue working with India through Strategic Partnership",
-      "summary": "Ulf Kristersson, re-elected as Sweden’s Prime Minister, thanked Prime Minister Narendra Modi today for his congratulatory message and expressed his readiness to continue working together through the Strategic Partnership. Sharing a picture with Prime Minister Modi from his visit to Sweden in May, Kristersson said that it was pleasure for…",
-      "url": "https://newsonair.gov.in/sweden-expresses-desire-to-continue-working-with-india-through-strategic-partnership/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "9ad321bde32618842474",
-      "title": "India widens its outreach among US lawmakers as Democrats take control of US Congress next month",
-      "summary": "India’s Ambassador to the US Vinay Mohan Kwatra stepped up outreach among US lawmakers as Democratic Party gears up to take control of US Congress next month. Kwatra met several Democratic lawmakers on the Capitol Hill, including Gregory Meeks yesterday, who is set to chair the House Foreign Affairs Committee. The Indian envoy […]",
-      "url": "https://newsonair.gov.in/india-widens-its-outreach-among-us-lawmakers-as-democrats-take-control-of-us-congress-next-month/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "3b0995cc9be73bc78a14",
-      "title": "UAE withdraws from Quad on Sudan, cites differences over approach to resolving conflict",
-      "summary": "The United Arab Emirates has decided to withdraw from the Quad on Sudan with immediate effect, informing the United States, Saudi Arabia and Egypt of its decision, the Ministry of Foreign Affairs announced on Wednesday. The decision follows consultations with partners within the group, reported the Emirates News Agency (WAM), with the…",
-      "url": "https://newsonair.gov.in/uae-withdraws-from-quad-on-sudan-cites-differences-over-approach-to-resolving-conflict/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "9359060594f48828f238",
-      "title": "UN chief warns of growing famine risk in Horn of Africa, seeks $2.8 billion in aid",
-      "summary": "The United Nations Chief has raised concern about growing danger of famine in the Horn of Africa and appealed to donors for 2.8 billion US dollars in aid to prevent widespread hunger and malnutrition. UN Secretary-General António Guterres said that the world must act before it is too late adding that climate shocks and soaring […]",
-      "url": "https://newsonair.gov.in/un-chief-warns-of-growing-famine-risk-in-horn-of-africa-seeks-2-8-billion-in-aid/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "Environment"
-    },
-    {
-      "id": "f0f62120712b57dc9883",
-      "title": "Sri Lankan Navy arrests 17 fishermen from Karaikal for allegedly crossing maritime boundary",
-      "summary": "Seventeen fishermen from Karaikal have been arrested by the Sri Lankan Navy for allegedly crossing the International Maritime Boundary Line while fishing near Neduntheevu. The fishermen had ventured into the sea from Karaikal fishing harbour. They were reportedly intercepted by Sri Lankan naval personnel around midnight last night and…",
-      "url": "https://newsonair.gov.in/sri-lankan-navy-arrests-17-fishermen-from-karaikal-for-allegedly-crossing-maritime-boundary/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
-      "id": "eb0edd528df2c10e5f05",
-      "title": "India and Malaysia hold first peer review on export controls in New Delhi",
-      "summary": "The External Affairs Ministry hosted the first Peer Review on Export Controls with Malaysia in partnership with the United Nations Office for Disarmament Affairs in New Delhi. The meeting was held between the 30th of November and 1st of December. It brought together representatives from the Ministry and other key stakeholders engaged…",
-      "url": "https://newsonair.gov.in/india-and-malaysia-hold-first-peer-review-on-export-controls-in-new-delhi/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "Economy"
-    },
-    {
-      "id": "0e7fe292aa69588294c5",
-      "title": "India and US hold talks to advance Bilateral Trade Agreement negotiations",
-      "summary": "A United States Trade Representative (USTR) delegation led by Chief Negotiator Brendan Lynch visited New Delhi to advance the discussions on the India-U.S. Bilateral Trade Agreement (BTA). During the visit, the two teams engaged in positive and forward-looking deliberations on subjects of shared interest. The Ministry of Commerce and…",
-      "url": "https://newsonair.gov.in/india-and-us-hold-talks-to-advance-bilateral-trade-agreement-negotiations/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-03",
-      "topic": "International relations"
-    },
-    {
       "id": "ebc05a561d27732c2a5a",
       "title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next - The Hindu",
       "summary": "",
@@ -2712,16 +2732,6 @@
       "topic": "General studies"
     },
     {
-      "id": "fc2bf87aefc65e8105ce",
-      "title": "పశ్చిమ గోదావరి జిల్లాలో స్టేట్ రివ్యూ మిషన్ (SRM) బృందం పర్యటన",
-      "summary": "పశ్చిమ గోదావరి జిల్లాలో వైద్య ఆరోగ్య సేవలు, అభివృద్ధి కార్యక్రమాల పరిశీలన నిమిత్తం ఎస్.ఆర్.ఎం (SRM) ప్రత్యేక బృందం ఈరోజు నుండి నవంబర్ 28 తేదీ వరకు జిల్లాలో పర్యటించనుంది. ఈ సందర్భంగా జి. నరసింహ నాయక్ , సి హెచ్ శిరీష మరియు జి. ప్రసన్న కుమార్ ప్రతినిధి బృందం జిల్లా వైద్య మరియు ఆరోగ్య శాఖ అధికారి డా. ఏం రవిబాబు మరియు సంబంధిత అధికారులు తో…",
-      "url": "https://westgodavari.ap.gov.in/పశ్చిమ-గోదావరి-జిల్లాలో-4/",
-      "source": "West Godavari district · తెలుగు",
-      "region": "Andhra Pradesh",
-      "date": "2026-11-24",
-      "topic": "General studies"
-    },
-    {
       "id": "1e253534640ef82c1893",
       "title": "IMD forecasts heavy rainfall over southern regions for four days",
       "summary": "The India Meteorological Department (IMD) has forecast heavy rainfall over Keralam, Mahe, Tamil Nadu, Puducherry and Karaikal during the next four days. According to the IMD, places in Rayalaseema, the Andaman and Nicobar Islands, Coastal Andhra Pradesh, Lakshadweep and South Interior Karnataka are likely to experience thunderstorms…",
@@ -2732,21 +2742,11 @@
       "topic": "Geography"
     },
     {
-      "id": "0b732235758420802e66",
-      "title": "RailTel bags Rs 27 crore order to develop AI-powered legal platform for Andhra Pradesh government - ETLegalWorld",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbkZRTDR3cDVnY1BEcWZ2OTlkRlNxdUE4Sk5LVXhiU0FTR1VjaE1ZRVh0UEpkSHMzZWVJdjVPOUktdjZsYmEtVXBrWkh5bzZfamdzN1VyU3BLUmFtMm1qSEpWcGRJbFd6RkFvWDg5OWtOelpVNVFGc0JEZEIxeDUzWG5Vc28zck1WVFNOenQyYVQ0NkNYNTRTSFpvLW0zbWQyRVpYelVOZ0FjX09WZ0Q2TlQ1dEFqMzBIRE1aTVZ2RjN3Zm1oUTktN1BHb3BPTW9WV09BcGp6czZvWC1XcllPZjdvZ0p6M1JZSHFYSXlYd0t4M29fS0xKRThB0gH_AUFVX3lxTE1yZ0xLSlNJRXZib0k5RzhGSkpvZWk5RVZTbndWamRRTWJiZmpHOWVHSFctc2szclNqUVRLS0I2UGIwTEZSaDZZMXdWUjEtZXhtWEV6OGsyQ3ZXVDREVW9WaFB4SHJ6R005cDlJaGxaVlo3alZIWHRJZTFsdWR2YXBYbXlzbkI3elBCcEV5eTNEWU5vWGRUVy1EU0trTTlGd192RDFoTW1qeEJ0YUNGVDRGOXBwNXgwekNCX29jVDJfMjVDMC1DaDhUR2RuMlFaY3pkclhhSERsem8xN1gtazE1cldWRmdnM0c5dDlYQktnclBLSGVkb1JyMXV1VUFFdw?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-11-24",
-      "topic": "General studies"
-    },
-    {
-      "id": "0929b3acde9dec65ee31",
-      "title": "How Palnadu Water Grid project sparks fresh Telangana-Andhra Pradesh water dispute? - Hyderabad Mail",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQk1weGhxZ3VjNDJpYnpBd0thcjcwV0lpUGRSZGYxRjJIcXpVT0xnR0VwMnN3UFpTMjU4Ri1CTS1IR2dncnk4WHVsV25kVnNYSjlfVzJaaUtVU05Ia1hmWFBpLVRVZG9KZFpVWDBqZUhtX0E4SGZNSEtCNUFPNDFXWVJLa3Z4dFFrZHR2bHVpeWJnbTRvVUt0d3l6ajljbElWd3c?oc=5",
-      "source": "Google News · Andhra Pradesh",
+      "id": "fc2bf87aefc65e8105ce",
+      "title": "పశ్చిమ గోదావరి జిల్లాలో స్టేట్ రివ్యూ మిషన్ (SRM) బృందం పర్యటన",
+      "summary": "పశ్చిమ గోదావరి జిల్లాలో వైద్య ఆరోగ్య సేవలు, అభివృద్ధి కార్యక్రమాల పరిశీలన నిమిత్తం ఎస్.ఆర్.ఎం (SRM) ప్రత్యేక బృందం ఈరోజు నుండి నవంబర్ 28 తేదీ వరకు జిల్లాలో పర్యటించనుంది. ఈ సందర్భంగా జి. నరసింహ నాయక్ , సి హెచ్ శిరీష మరియు జి. ప్రసన్న కుమార్ ప్రతినిధి బృందం జిల్లా వైద్య మరియు ఆరోగ్య శాఖ అధికారి డా. ఏం రవిబాబు మరియు సంబంధిత అధికారులు తో…",
+      "url": "https://westgodavari.ap.gov.in/పశ్చిమ-గోదావరి-జిల్లాలో-4/",
+      "source": "West Godavari district · తెలుగు",
       "region": "Andhra Pradesh",
       "date": "2026-11-24",
       "topic": "General studies"
