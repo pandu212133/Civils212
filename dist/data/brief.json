@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T07:28:14.391440+00:00",
+  "checkedAt": "2027-01-01T07:42:13.659583+00:00",
   "sources": [
     {
       "name": "Akashvani · Andhra Pradesh",
@@ -10,7 +10,7 @@
     {
       "name": "Press Information Bureau",
       "status": "ok",
-      "count": 40,
+      "count": 4,
       "region": "India"
     },
     {
@@ -52,6 +52,196 @@
   ],
   "items": [
     {
+      "id": "8ad1e7293582d6272173",
+      "title": "Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Industrial Growth with its Net-zero Pathway",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2358019",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Environment"
+    },
+    {
+      "id": "5834d7186046264a352b",
+      "title": "Government Notifies the Telecommunications (Television, Radio and Associated Services) Rules 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2358054",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "General studies"
+    },
+    {
+      "id": "f101afeba4c219bdfc35",
+      "title": "Health for All in 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2358050",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "General studies"
+    },
+    {
+      "id": "2b0e54257de1af8cc979",
+      "title": "Railways (Amendment) Act, 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2358034",
+      "source": "Press Information Bureau",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Governance"
+    },
+    {
+      "id": "3137de755b360c4bf577",
+      "title": "Central Motor Vehicles (18th Amendment) Rules, 2026 come into effect",
+      "summary": "The Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 have come into effect today. The revised rules aim to strengthen safeguards for vehicle owners and prospective buyers while streamlining the documentation and registration process through the VAHAN portal. According to the Ministry of Road Transport and Highways, the changes…",
+      "url": "https://newsonair.gov.in/central-motor-vehicles-18th-amendment-rules-2026-come-into-effect/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Governance"
+    },
+    {
+      "id": "ced9b50f590a62743797",
+      "title": "Government notifies greenhouse gas emission targets for iron and steel sector",
+      "summary": "The Government has notified Greenhouse Gas Emission Intensity targets for Iron and Steel under the Carbon Credit Trading Scheme. The notification, issued on 29th December last year, brings 255 obligated entities in the sector under the compliance mechanism of the Indian Carbon Market. Ministry of Environment, Forest and Climate Change…",
+      "url": "https://newsonair.gov.in/government-notifies-greenhouse-gas-emission-targets-for-iron-and-steel-sector/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Environment"
+    },
+    {
+      "id": "ed9c17996dc38967a118",
+      "title": "VP Radhakrishnan extends New Year 2027 greetings to Indians worldwide",
+      "summary": "Vice-President C. P. Radhakrishnan has extended warm greetings and best wishes to the people of the country and Indians living across the world on the occasion of New Year 2027. In a social media post, Mr. Radhakrishnan highlighted India’s achievements during 2026 in areas including the economy, trade, women’s empowerment, science and…",
+      "url": "https://newsonair.gov.in/vp-radhakrishnan-extends-new-year-2027-greetings-to-indians-worldwide/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Science"
+    },
+    {
+      "id": "555bb6b700c8d5389510",
+      "title": "India welcomes 2027 with nationwide New Year celebrations amid chilly weather",
+      "summary": "India welcomed the New Year 2027 with nationwide celebrations as thousands of people thronged outside, braving the chilling cold on the night of the last day of the year. In Delhi, a large number of people rushed to iconic places of the city, including India Gate and Connaught Place, with Delhi Metro running extended services […]",
+      "url": "https://newsonair.gov.in/india-welcomes-2027-with-nationwide-new-year-celebrations-amid-chilly-weather/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Geography"
+    },
+    {
+      "id": "8a86fb1afd66e08f8ecc",
+      "title": "Defence Minister Rajnath Singh extends greetings on DRDO’s 69th Foundation Day",
+      "summary": "Defence Minister Rajnath Singh has extended his greetings to all scientists and personnel of the Defence Research and Development Organisation (DRDO), and their families on the occasion of its 69th Foundation Day today. Mr Singh said that their dedication to scientific excellence, innovation and national service is instrumental in…",
+      "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-extends-greetings-on-drdos-69th-foundation-day/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Science"
+    },
+    {
+      "id": "7e8d20e4439a48490c9d",
+      "title": "President Murmu gives assent to National Anti-Doping (Amendment) Bill",
+      "summary": "President Droupadi Murmu has given her assent to the National Anti-Doping (Amendment) Bill, 2026, which is aimed at strengthening India’s anti-doping framework and reinforcing the commitment to clean, fair and transparent sports. The bill was passed by the Lok Sabha on the 29th of December and by the Rajya Sabha on the 23rd of December…",
+      "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-national-anti-doping-amendment-bill/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Governance"
+    },
+    {
+      "id": "22d2f458ff0ff4f2bf09",
+      "title": "PM Modi extends New Year 2027 greetings to people",
+      "summary": "Prime Minister Narendra Modi has extended greetings and best wishes to everyone on the occasion of New Year 2027. Sharing a Sanskrit quote on his social media, the Prime Minister expressed hope that the New Year will bring auspiciousness and inspire people with wisdom, skill and noble resolve. He also wished that everyone’s lives be […]",
+      "url": "https://newsonair.gov.in/pm-modi-extends-new-year-2027-greetings-to-people/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "General studies"
+    },
+    {
+      "id": "98a742c84afc5a470def",
+      "title": "Government plans to introduce 200 trains in Delhi region over next four years",
+      "summary": "Government plans to introduce 200 more trains in Delhi region over the next four years. Railway Minister Ashwini Vaishnaw reviewed the plan and discussed the core strategy, infrastructure requirements and operational details for expanding train services. The plan aims to decongest the railway network in the national capital, address…",
+      "url": "https://newsonair.gov.in/government-plans-to-introduce-200-trains-in-delhi-region-over-next-four-years/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "General studies"
+    },
+    {
+      "id": "10fcb185ea45c9e51cd2",
+      "title": "Ten challenges before Indian economy in 2027 as growth faces inflation and other hurdles - cfo.economictimes.indiatimes.com",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPckF4Y1dEZFRILU1mYlB2X2hlUUwxUkQxYnl5WmVJQlU2QjNSSlVVQUVyMV9hRkZZOUhOSXNNZXRTaW4wRW9GeTR3MlpGMUc2bnFWTEtiWVE5aEJFSy1VSmFSdGI0dk15NTBmdF9rU1VuSUFvaWVMTUNKVFR2NFduNG9YQ3VXbktHeUozTHhnYjY1MUZRV0czQ1dZU0w0NmM4M1dlR3dGdDNhV2xIUzN2WEs1cUZOeHItMklyTWI3MUxibHE0UmxVMENRdWxVZWJVem4zM2JOajl0Z1RlbGRheWZSUGhlbFHSAewBQVVfeXFMTlZYek9nZ1o0cUVKRGlxN0ZTbXlOVVZCTE1NZTNKYm9EOUpsMXRwdWVyX0c1eG1iVlk1T19SVkkyVjFrUzhGU0tYZElqX1FmaDNtTjJFRW1teE14WEw0TkhvQjJ3dVFhOGx5eS04QU9CSEdXWGlnWmRHcDNoN1VkY0JMcGNSN3JVRXBkOGdhTEdCUDcwa1VpamhLckhKQjlISlBrWFdRcFo0aHFyb3F0QlhITWF2UG9ITldiNzVFbFYyaEhRVWxxdGVOdXZZWXRhaEtNaFNGa0Y2a2t4cTMxckhzX3VrNW5VOFlqNUU?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2027-01-01",
+      "topic": "Economy"
+    },
+    {
+      "id": "00cabaf7c390a9a67b3d",
+      "title": "Nepal announces 17-point plan to strengthen disaster preparedness",
+      "summary": "Nepal has announced a comprehensive 17-point plan to strengthen disaster preparedness, improve early-warning systems and accelerate the rehabilitation of communities affected by floods and earthquakes. The decisions were taken at the 22nd meeting of the National Council for Disaster Risk Reduction and Management, chaired by Prime…",
+      "url": "https://newsonair.gov.in/nepal-announces-17-point-plan-to-strengthen-disaster-preparedness/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2027-01-01",
+      "topic": "Geography"
+    },
+    {
+      "id": "497d1c026cb17b2fa1e1",
+      "title": "US President Trump signs declaration to raise tariffs on Canadian vehicles to 35%",
+      "summary": "US President Donald Trump has signed a declaration to increase tariffs to 35 per cent from 25 per cent on Canadian vehicles, auto parts and core automobile parts, White House said in a statement. The statement said that President Trump is taking action to protect our national security and address Canada’s retaliatory tariffs targeting…",
+      "url": "https://newsonair.gov.in/us-president-trump-signs-declaration-to-raise-tariffs-on-canadian-vehicles-to-35/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2027-01-01",
+      "topic": "International relations"
+    },
+    {
+      "id": "7d79ec82132add7b2eb9",
+      "title": "World welcomes 2027 with dazzling fireworks and grand celebrations across globe",
+      "summary": "Revelers across the globe joined the fanfare to say goodbye to the passing year of 2026 and welcome the New Year of 2027. Starting from Kiribati, the New Year Celebration continued to other major cities in different countries. In Australia, crowds enjoyed fireworks and a music extravaganza over the Sydney Harbour Bridge and Opera House.…",
+      "url": "https://newsonair.gov.in/world-welcomes-2027-with-dazzling-fireworks-and-grand-celebrations-across-globe/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2027-01-01",
+      "topic": "International relations"
+    },
+    {
+      "id": "ca84d1cdce7f67ca08c4",
+      "title": "Global Crossroads 2026: A World in Flux, an Order Under Strain - DT Next",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSk0xSHNSYko2ZlZrQjBEd1RFNGZRZXpyMnpENWxTSTkxZmVyV3hkRzdvd2hmQ0UyTmlWNlAyOV9LUzdZaVUtT3Y3c3I2YVVUbWEzN01NT0ZvWkkxM0IteHlCRHBiSXRHVWx4czZLcTlXQnZWc202VDZYVmhCbVpCU3ZTOXAyT281eVFwOHdyTTHSAZ4BQVVfeXFMT1g1ODBzcXJBX01vV3VtNXNwV1hGNTlyS0h3QUVodkxfUkowc0FmV0RwMTVjYmNNWW8xeHNrYzRQQUZxNVhjc2RZY2ZyajNJbnIyaVlEZGRtcjRCOEo1Rk0xNHp0Nmk1aTZ5SHpwY196WVp3WkpYNUlWd3NlRmdCZDhZVWtQS3QzMjlCN21MMDF6SVdfMXVIT09GMjlwMUE?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2027-01-01",
+      "topic": "International relations"
+    },
+    {
+      "id": "50aff5a122bf3f1f0102",
+      "title": "Andhra Pradesh HC notices to government on DSC selection - The New Indian Express",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYV9UMVhpcWRHNUlSR2VWcmk5QmgxbnZ4MGNMNGhLVmhPOGZmRlVYSHNJaFUzVHM1SkotLXhLdDFGRTBMaHR6S1l0cWQ2VkVfeHZ3aTlaaTBPbkNwbVVQakdOREdrMGxwUmxLbGVBUUdrNERTeFVqV2pqSVNOeDlfTjhGZE9SMjRfOHJMUXR1SFlwMTNzRzhVYmlRV0NhZUswVktqNFplWDg1MnRPZ1NnMXlwRU1FYjFzTU1BRnJTM3fSAc4BQVVfeXFMTkhDdVdfYVlxV3ZnOGdDX0pmTjA5ejBOSnVHcVlTM2k3UzZHX25qeVlnSlRaUEdKM0I0R3RHX0ZDSlZYc2dpckJTcDViQ1hvRGM5Nm5iY2VwYmFlTVZMbWNUUUljSDcwUXpxdU5Yam1uU0ZyQkhaYV9kSkdoUExZaHZqak93NDREdWprX2JpUnZ0anNTdmlkSDFxNGg4M0NDTFJGRzVIazMwWF9hVGxTZzlxdVIyeHBMM0t6cWNkUmVLWS14c1kxWWJjTHR4QVE?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-31",
+      "topic": "General studies"
+    },
+    {
+      "id": "5bc363ac1d88cf179a18",
+      "title": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh - The Hindu",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaEIwMWI3NHlSampObzdRUVotMTRUQU1mTGxydU5sR2tNYzZpOUVWNWljVVh3cW9RUWswZTNqOUJoZXdubWRRYkdlLWF1SVFEaFFsX0Q5anNSeEIyR3ktVHVZNG9JSjN2UVl5SUlXcGFUNVk1S1hNaW5iS21rekxZc3VvZU1tVllYYWRxRzNnMGZBS0NXbm5pVEFGMVk0R1NUMGNNdVgwUFVUbmFSbnFrVDNnSWpnc0syd1AtM0cwSVZWRDlLVm4yYm9MOVgwaVYzcTc0TGtTOHBQZHFxbXMw0gHmAUFVX3lxTE5TWWRhQTkyanVMaGQ2Rk9IWEluRU1FVjk5ZWNrUE5GVlZXcV8yTXBTQWplSXR1QVlydnIwWlJ4YVpvQW5Nc2VoVWNJNm90YU96N1pESkNuWEhPT2Zodkl3MHcxdGlaTkxaWG1EM29sU0hWSzhaMDRLMzVYa3I0V1o4SHA0Z0c5bmV6VE14TGJISG4wLVpaREpaLVZFeWo3UGFLa1JZWFE3ZV92NVBNMlBHOVNjX1V1N1c4Wlh2RERWZmxjY1hFQ2tuN1JPQjNORWhJdlFnbkpaR2ZVNTNPNUNhRmlRME9R?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-31",
+      "topic": "General studies"
+    },
+    {
       "id": "84ecc44951168fec81f5",
       "title": "Visakhapatnam BSE office to boost MSME listings from Andhra - The New Indian Express",
       "summary": "",
@@ -60,6 +250,36 @@
       "region": "Andhra Pradesh",
       "date": "2026-12-31",
       "topic": "General studies"
+    },
+    {
+      "id": "ab952d2cabd42ed095ca",
+      "title": "UIDAI extends free email update facility through Aadhaar app till December 2027",
+      "summary": "The Unique Identification Authority of India (UIDAI) has extended the waiver of charges for updating email addresses through the Aadhaar mobile app for another year, from 1st January 2027 to 31st December 2027. Under the existing provision, a fee of 75 rupees was payable for updating an email address in Aadhaar. This charge was waived […]",
+      "url": "https://newsonair.gov.in/uidai-extends-free-email-update-facility-through-aadhaar-app-till-december-2027/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-31",
+      "topic": "General studies"
+    },
+    {
+      "id": "a964d798da75236293ea",
+      "title": "BJP hits out at Rahul Gandhi for allegedly mocking delimitation commission process",
+      "summary": "The BJP today hit out at the Leader of the Opposition in the Lok Sabha and Senior Congress Leader Rahul Gandhi for allegedly mocking the delimitation commission process. Addressing a press conference in New Delhi, BJP Spokesperson and MP Sambit Patra accused Mr Gandhi of engaging in the politics of spreading confusion. Stressing that the…",
+      "url": "https://newsonair.gov.in/bjp-hits-out-at-rahul-gandhi-for-allegedly-mocking-delimitation-commission-process/",
+      "source": "Akashvani · National",
+      "region": "India",
+      "date": "2026-12-31",
+      "topic": "General studies"
+    },
+    {
+      "id": "ad2ef7c24ce927e9d64d",
+      "title": "Will 2027 be a year of tailwinds for India’s economy? - Livemint",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1U5Rjd6TFpjUmNEdzZiRk1MZzVFUzdSNDN0S0JhS3lpS2dFRHNwY1lJU2lqbTlUWmFmTHJYakV0eG1xR3lWTG1fdmkySVBmTVdWcUQzZTd1NXVuY3lfMHFoVnBjZ0ptd29abHlMN1NQUTJNZXZ0NVNGaXR5aHA4WWU0SnRNNHV2a3BGZlEyZmllalEtZGcxZ0dVVnZJSmp5QWVrRVVHdkZ4d1HSAbABQVVfeXFMUF9ROXF6SmMzVmw4a3Nwb0loT0ZUYUluLUoxX2pnZXBieWZzUk1mcWJpTFZHOXFjYVltTk5CYXJ6MVo1YWpMLUtWZlNhVWJaRWJ3R0Z1RDRyT0lGaS00LXV6VVBwMXFLYUdHVV93ZWhQRGhNTHVkYjlONTNDOTBVN2JqekpYb1hRTF9VUC1hYWZJZHlBdG1OY3RqT0xmS1VJNUhDM1preGRwRVRUaGlLazE?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-31",
+      "topic": "Economy"
     },
     {
       "id": "517c53ef7fc1f286b7dd",
@@ -192,6 +412,56 @@
       "topic": "General studies"
     },
     {
+      "id": "49beb828b3011875085d",
+      "title": "Russia and Ukraine begin 48-hour ceasefire on New Year; Exchange 700 prisoners",
+      "summary": "Russia and Ukraine today began a 48-hour ceasefire to mark the New Year and exchanged another 700 prisoners of war in what officials described as the largest prisoner exchange since the war between the two countries began nearly five years ago. Officials from Moscow and Kyiv said that 350 soldiers from each side were […]",
+      "url": "https://newsonair.gov.in/russia-and-ukraine-begin-48-hour-ceasefire-on-new-year-exchange-700-prisoners/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "International relations"
+    },
+    {
+      "id": "2b191ca98b1b80185d45",
+      "title": "Israeli govt to vote to establish ministerial committee to advance India-Middle East-Europe Economic Corridor on Jan 3",
+      "summary": "The Israeli government is set to vote this Sunday(Jan 3) to establish a ministerial committee to advance the India-Middle East-Europe Economic Corridor (IMEC) initiative. The IMEC, a transformative initiative aimed at boosting connectivity, trade, and sustainability across three regions, was formed on the sidelines of the G20 Summit in…",
+      "url": "https://newsonair.gov.in/israeli-govt-to-vote-to-establish-ministerial-committee-to-advance-india-middle-east-europe-economic-corridor-on-jan-3/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "Economy"
+    },
+    {
+      "id": "7e6b50af1d79fdd866ea",
+      "title": "Folk Tales exhibition in Dubai showcases India’s diverse traditional art forms",
+      "summary": "India’s rich and diverse artistic heritage is on display in Dubai at ‘FolkTales – Stories in Every Stroke of Bharat & UAE’, a unique exhibition showcasing distinct Indian art forms and their cultural narratives. The exhibition brings together traditional painting styles, artistic interpretations of India’s literary and spiritual…",
+      "url": "https://newsonair.gov.in/folk-tales-exhibition-in-dubai-showcases-indias-diverse-traditional-art-forms/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "History"
+    },
+    {
+      "id": "ce0ed356812c730ca4ec",
+      "title": "US President Trump signs legislation to ban vehicles from Chinese Russia, Iran & North Korea until 2042",
+      "summary": "US President Donald Trump has signed legislation banning the import, manufacture and sale of vehicles linked to China, Russia, Iran and North Korea in the United States until at least 2042. The legislation also prohibits certain automotive software and hardware linked to these countries, with its primary focus on China. The law allows…",
+      "url": "https://newsonair.gov.in/us-president-trump-signs-legislation-to-ban-vehicles-from-chinese-russia-iran-north-korea-until-2042/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "Governance"
+    },
+    {
+      "id": "c5ef260f7b4ea8cdb5d3",
+      "title": "Chinese Premier Li Qiang signs new regulations to implement China’s Counter-Espionage Law",
+      "summary": "Chinese Premier Li Qiang has signed a decree introducing new regulations for implementing the country’s Counter-Espionage Law. The regulations empower national security authorities to impose restrictions and take counter-measures against espionage organisations and their members. The new regulations, comprising six chapters and 46…",
+      "url": "https://newsonair.gov.in/chinese-premier-li-qiang-signs-new-regulations-to-implement-chinas-counter-espionage-law/",
+      "source": "Akashvani · International",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "International relations"
+    },
+    {
       "id": "57a3e459d6458b99fe67",
       "title": "US President Donald Trump signs 103 bills into law, vetoes 3 others",
       "summary": "US President Donald Trump has signed 103 bills into law and vetoed three others ahead of the New Year. The legislation covers a wide range of areas, including national security, healthcare, aviation, environmental regulations, scientific research and economic development. The three vetoed measures relate to a water supply project in…",
@@ -210,6 +480,46 @@
       "region": "World",
       "date": "2026-12-31",
       "topic": "International relations"
+    },
+    {
+      "id": "ab50ae404045ee974d9c",
+      "title": "Beyond Trade Deals: Fixing the Foundations of Indian Manufacturing - India Foundation",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGdESGdoVDdaRkxqRnpMMmI2YVY1RzlmTWt2R3FzYUd6VXlBeU9vQ2ZxajAtajR1UzhnRmg1MGNVdjdKRktRblJxT3E0VjhObDlFRHRpUFZtbjVXa0d6UE50Z3JLSjlGVGZGTFJvWk1ETjVlMm5RLWZSMVJhcjVHTkF2ZXBfZmVnekptWXBvN3h5MzNmNjlXOThrUmlLdXpjYWJNSWU1dWJGRHgwNFBwQmNWZ09BZnU5aDBR?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "International relations"
+    },
+    {
+      "id": "49baf663ca2609a8530c",
+      "title": "Georgia’s Race Toward a Green Economy: Turning Global Climate Pressures into Trade Opportunities - Devdiscourse",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWl82YkQ5SGRUdlNtYnlVMmg4c08xVzFJX1VLNVh5YThDVDR6NVl6Y1BJLUFiYjYwakpTelpJM3RTYUpmaDNnQXRYTDltYk5SY0VjUl9uMzdYRWoyMjdPWi10bzI2dllIdVpHSEotd240VHdaRHMxNWZGZW56ZUxiTl9JamVTd0dBSkRVclI3WjFpZEgyN1VaS29qb09wYlRqZTVWMWpFaU9PSkFOcWFJTDVDNzRkeGk4TEtkSmw0SXE4UnBYcEliTlp0b2xkZURCMUVSckx1aGUzOWR3ckVlMEJR0gHnAUFVX3lxTE40TDJDRjZuVnVZV3EtaFgyM0tDUy02Uk16UW51b0xMUnBMZjJWYmFUdk5Renlla2RoZjJpenFtLVZQbnZqb1EwRmdIMUZvV2pNSHRQMllQdHZkRXdPNUdvMUtjYVpGS2syQ3BMQnVEam9RWmxqWEJlSnZhMmNMUWktSGxEb0hrdkZMOHRNR2ZUSWpiejZiMXU2TzdJQTd4WHdtRk9rc1RFNGZ5YlVoRnpJakpzZ2d6Yl9tM2hNRmF4eDkwWGI3SWRnOHFKajJ2em04WjRUZWxCTGREbjZLSS1JM0VFdDhhWQ?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "Environment"
+    },
+    {
+      "id": "2a094cc71dfdd3ae857c",
+      "title": "The year in insects: New species described and emerging conservation challenges - Mongabay",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnVCbk42NXJKcGwxb1NFLTg1RWx6YmIxQWlIbmVIa1EwMjZKT2g0Unc0MUZoNmMyaFM5djQ4TF9nYnYxNTFhbzJQaFRqNU5ZZHNvbFVRYXVmRURFNFFRbjU3QmxvTVB1MTE3cWRGWWM0b2JNbWdRNkpJVlMzQlcxQjRLV0hSX1k2MUI4LWtuVUo3VVZsTHJ6clpnUmdsRGd4LU1sdGgyXzU0c1R1MU5FMEhlcEdGMHhCZEZv?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "Environment"
+    },
+    {
+      "id": "9ce4b7684b2be89822ba",
+      "title": "India's weak monsoon makes global climate disaster list, but where is the economic damage bill? - Business Today",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSzM5bGFsVG9LZ3NTczNpLWtWZkZYMlBodnQwaU81SHdIVGE5SXNpRGhJNVpFaF9iZ3BadDJzYndqNnRweUpKTm9wMFduMjNINE9WVE5KNzRha2tHYmNOWk45QnFhNTltV3NwZTdtS29FS2RwYWdjcXRXRlFTdkZlODFfMzNDR0Z6NnhHa2h1MU9yTThVbkFOZkpfcjJEUUxVakNyMHV0ZjZIUFNCT2poSnozb1lWTWlUbXJrU0lQNFZyWTN6cjFFeF9EckVTMEMzVWNuSTRkM2I1NUk2VGlyaTdhb3RBMUhjTVV3aE1aaTN5QdIB9wFBVV95cUxOaTM0SUNIMFpZRlQtS0gyTWt0THUyYnp5WEpnYW1zY053eFBfOFVsLUFfcWVqM0lZdnhUWXNUdjdzczh3dXVGcGd6YW9rb2Y5UEQ4bU16TktBOWo3SXg1UU4tRW55TmdkenNNSnZHZmRmOVMxS1hyekJaeEFxTmdHQ0NCODBJUjdURTNlNXIyZlhzWEdsSC13aEZiZ1BfVXBQbk1HeWpFcmhJcUVMb0h2Rl84c1RDTlVuazJwQU0tOUMxRWRDcERFMmlCX2pURjMxaUNrZnNObm9UV1Q2RTR1WlZUb0xJWWVVMk1lNVRmOVJoNnZVVnNZ?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-31",
+      "topic": "Environment"
     },
     {
       "id": "a05f2c3ee97309f709d1",
@@ -252,26 +562,6 @@
       "topic": "International relations"
     },
     {
-      "id": "ab50ae404045ee974d9c",
-      "title": "Beyond Trade Deals: Fixing the Foundations of Indian Manufacturing - India Foundation",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGdESGdoVDdaRkxqRnpMMmI2YVY1RzlmTWt2R3FzYUd6VXlBeU9vQ2ZxajAtajR1UzhnRmg1MGNVdjdKRktRblJxT3E0VjhObDlFRHRpUFZtbjVXa0d6UE50Z3JLSjlGVGZGTFJvWk1ETjVlMm5RLWZSMVJhcjVHTkF2ZXBfZmVnekptWXBvN3h5MzNmNjlXOThrUmlLdXpjYWJNSWU1dWJGRHgwNFBwQmNWZ09BZnU5aDBR?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-31",
-      "topic": "International relations"
-    },
-    {
-      "id": "483255be57b99b465466",
-      "title": "The year in insects: New species described and emerging conservation challenges - Mongabay",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1FIeGZqT3V0d1J5cjVSUFZhY1R0THE0OFVTTExrWDRaMFRIOGNqMFVpd0ZTQnFpQUxqNWN6RlNyVU1aY2NPMnVvWUVkLVBTaUZKYklJOGdSalNhZ1BrUGtlSllRVHB4YlktZkd6ZHRpYUFzOTdOSmJOYkJqM1VHNkJsanlXY0lmbzBIeFhyN0dLRzBPdkdyaVZlZ05KNWdycEZMZW9URzUtUDQ1SWJEdHgyWlNmY0VYMzE4UEZaT2dISWZ2VUE?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-31",
-      "topic": "Environment"
-    },
-    {
       "id": "e9805a09609efd8b2348",
       "title": "Andhra Pradesh Directs DISCOMs to Meet Renewable Targets at Least Cost - Mercomindia.com",
       "summary": "",
@@ -290,6 +580,36 @@
       "region": "Andhra Pradesh",
       "date": "2026-12-30",
       "topic": "General studies"
+    },
+    {
+      "id": "f108221f276f6ef13bba",
+      "title": "Juno Joule Secures German Grant for Andhra Pradesh Project - Construction World",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3JJaU5hV21JaDZjdjZleWl4andMS2R4VktJNW51MTB3MlJ1NlBmTHFOM3d1QmtUTHBIVjRJb1hkS3NBN01OUU56VGI0MkYwbHk0b1poWDJQVkpKNGstRWd4UHZsMm5QbGFOajdvR2dOV2M2OUFJMmZZZzMyWTBsYWJWbVBSUTU4Ml9IV2pVa2ZXVDk5dV9hTEwxaDB3Q1BqRnFuR1U5RXp2a0xSWmMyc0ZIWTdaNUhndmg4ZXlQbWhGMk43ZS1zV2JXYw?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-30",
+      "topic": "General studies"
+    },
+    {
+      "id": "dda9faef869bb3626e66",
+      "title": "Measuring India's green economy: 36 green value chains - CEEW",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVVMLUtNLWdHZXBaV2JreTVWVkFELW42V3hCaWF2Z1drX3JUOUQwRFhnZGgxWEYtcDl1Yjg3bHI3ZHl5M2RRSlFTR0JtZEZORXVEbjJYRkZybnFXeUE4RDFQU0V1U0hHUl8wc3pkdzFoTmNqdW5Cd0t0dUc1dk8wLTNBWQ?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-30",
+      "topic": "Economy"
+    },
+    {
+      "id": "7813e30bf97797eb8c46",
+      "title": "India may become fourth-largest economy in 2027: Opportunities and risks ahead - The Financial Express",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb1ZMU2RFc05qOVR0R1lyWVJMWHkyeDhkVlV1Q05TX0NWZ1FyalRvLWE4UUx1ZjdkWnMxMnAzeDBLVjRIa0IxTk96YWVKTUg2ZlU5a2JHQUJaZkJuMkNnc1V5N1ZqbGhCVGl6OW9lN1NCZDcybXFzb1hnWm1PWGZhbWs1RTBwWThPblhMdFRzUWtCdksyMm91QVNkR0xITHY2X2V0MWlsd19SYjB4UDZ5cXJUMTdUSXAwcTdsWWpuRHEtWUpmYkVsakh1eWVpSzTSAdYBQVVfeXFMT0U5VXZpYVlERnNjZEEzOThVN1h0TmpKbmhURVFRc1h6S3dweHBmd0NTM0p5V05VNDA5Tmc4X0d4MkJJczNCVTlIZGsydkZJVkxDRlRybHZJUEFCRWxOVVg0SDFSbmc4T0lhenRfY2V1bmFabWxvVDRNSTktVzk3WUtxTXNFWG05SUo0RWtfMUdneXAxRXEyUkFQTnpiemhYYkJhWjlOZHVtOTUxME1mMHJVZWp0UVhJMHpXMF83d2hFSXFUWlRNOVhvdHd6d00zVWx6bzBzUQ?oc=5",
+      "source": "Google News · India",
+      "region": "India",
+      "date": "2026-12-30",
+      "topic": "Economy"
     },
     {
       "id": "80cc638047db05c4d14a",
@@ -662,16 +982,6 @@
       "topic": "Governance"
     },
     {
-      "id": "dda9faef869bb3626e66",
-      "title": "Measuring India's green economy: 36 green value chains - CEEW",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVVMLUtNLWdHZXBaV2JreTVWVkFELW42V3hCaWF2Z1drX3JUOUQwRFhnZGgxWEYtcDl1Yjg3bHI3ZHl5M2RRSlFTR0JtZEZORXVEbjJYRkZybnFXeUE4RDFQU0V1U0hHUl8wc3pkdzFoTmNqdW5Cd0t0dUc1dk8wLTNBWQ?oc=5",
-      "source": "Google News · India",
-      "region": "India",
-      "date": "2026-12-30",
-      "topic": "Economy"
-    },
-    {
       "id": "ce7d1667f416fe6eb814",
       "title": "NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education",
       "summary": "",
@@ -842,6 +1152,26 @@
       "topic": "General studies"
     },
     {
+      "id": "e1f5e2f23a663824adae",
+      "title": "Energy transition outpaces climate diplomacy - China Daily Global Edition",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVlNS3NUdlVRdE9NXzRRbE1aVFJnRnJsVGJGNEFxeC0xNlNfRmFIeldLWS03MzRvYW1fTlh5RG0wZ242eEZvRXQtLUpwME5vTWJyeGJod3paNUg1MHoxNk14WXRvWHdDZlNWeUJYTmJTM205bGxheWU0Q1R1TTFGZzZn?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-30",
+      "topic": "Environment"
+    },
+    {
+      "id": "b73c8c45175bd2c0388f",
+      "title": "News Analysis 31 December 2026 | Latest News & Current Affairs - Drishti IAS",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYm51a2s5em5RamVZSEdFNm14TDBSaFhwU2NVcmZFVVZVRFhPdWx1NGV1WXRPZjBqQWJCSzBuazk4OG41NVUzM0pndFpQVWd3Q2xYOUgyUGZMc3RTdEdfbExTR3ZtdF8ybjFmZEkydUd5NjRnSGNyOUkwNV95UnJDS3lmQW9ULTdxdVRqZm5XRlRYeTdKenA0?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-30",
+      "topic": "International relations"
+    },
+    {
       "id": "a22cfa28447937fa4c89",
       "title": "Rajasthan Cabinet approves Social Security Code, other measures",
       "summary": "Rajasthan state cabinet today approved the Social Security Code, along with several other important decisions. With the approval of the new Social Security Code, workers in the unorganised sector and gig workers will be able to access social security benefits similar to those available to workers in the organised sector. Deputy Chief…",
@@ -880,16 +1210,6 @@
       "region": "World",
       "date": "2026-12-30",
       "topic": "International relations"
-    },
-    {
-      "id": "e1f5e2f23a663824adae",
-      "title": "Energy transition outpaces climate diplomacy - China Daily Global Edition",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVlNS3NUdlVRdE9NXzRRbE1aVFJnRnJsVGJGNEFxeC0xNlNfRmFIeldLWS03MzRvYW1fTlh5RG0wZ242eEZvRXQtLUpwME5vTWJyeGJod3paNUg1MHoxNk14WXRvWHdDZlNWeUJYTmJTM205bGxheWU0Q1R1TTFGZzZn?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-30",
-      "topic": "Environment"
     },
     {
       "id": "ede7ae37463475d9f846",
@@ -1012,176 +1332,6 @@
       "topic": "Science"
     },
     {
-      "id": "2fc67cac52607424068e",
-      "title": "PRESIDENT OF INDIA INAUGURATES RASHTRAPATI UDYAN AT DEHRADUN",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356595",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "a7cea137ad0adc436b1b",
-      "title": "LOK SABHA SPEAKER RELEASES COMMEMORATIVE POSTAGE STAMP IN MEMORY OF SHRI K. R. MALKANI",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356694",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "ffba8cc559b9e3686e0b",
-      "title": "Prime Minister expresses happiness at receiving economist, Smt. Shamika Ravi’s book and notes its relevance as women’s reservation in legislative bodies becomes a reality",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356600",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "72a15efd5ccb0054e4e4",
-      "title": "Prime Minister congratulates Pranav V on winning the FIDE World Rapid Championship",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356385",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "b4d87315ab48c64b22e4",
-      "title": "Prime Minister shares Sanskrit Subhashitam emphasising truth as the greatest strength and foundation of society",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356335",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "eec8a269b511d9396f05",
-      "title": "Expansion, Research and Global Recognition of Ayush Systems of Medicine",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356370",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "Science"
-    },
-    {
-      "id": "443bea5af88279a68410",
-      "title": "INTERNATIONAL PROMOTION OF AYUSH",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356368",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "4ef136d915c881ec90c9",
-      "title": "General Election to Legislative Assemblies 2027: ECI Reviews Poll Preparedness for the Forthcoming Assembly Elections in Punjab",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356689",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "452a647dd18244ee4bab",
-      "title": "During Question Hour in the Lok Sabha, Union Minister Shri Shivraj Singh Chouhan strongly defended the farmer-friendly policies of the Modi Government",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356845",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "ca247847226cf1379e18",
-      "title": "Promotion of Modern and Innovative Agricultural Technologies",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356599",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "Economy"
-    },
-    {
-      "id": "cbca56b6d361d45eb80f",
-      "title": "No Shortage of Fertilizers in Odisha During Last Three Agricultural Seasons: Smt. Anupriya Patel",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356596",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "Economy"
-    },
-    {
-      "id": "718647cb73ad1ef43e83",
-      "title": "Strict Enforcement Against Substandard Fertilizers and Strong Push for Soil-Friendly Practices in Assam: Smt. Anupriya Patel",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356594",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "dd167b7997ca59577f98",
-      "title": "First-Year ICAR Studies Indicate Scope for Reducing Conventional Nitrogen and Phosphorus Application with Nano Fertilizers: Shri Jagat Prakash Nadda",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356593",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "6b4fb0873e8e55d4feba",
-      "title": "Government Accelerates Self-Reliance in Fertilizer Production Under NIP-2012, NUP-2015, and NIPU-2026: Smt. Anupriya Patel",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356592",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
-      "id": "7b8f115062814402999d",
-      "title": "FTA Utilisation Manual Launched; to Help Indian Businesses Leverage Market Access Opportunities",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356612",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "Economy"
-    },
-    {
-      "id": "e0d2c969269640313e33",
-      "title": "India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356391",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "Economy"
-    },
-    {
-      "id": "d965ffe3479527000fec",
-      "title": "Department of Food and Public Distribution Announces Extension of Sugar Stockholding Limits for Bulk Consumers with Relaxations for Imported Sugar",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2356584",
-      "source": "Press Information Bureau",
-      "region": "India",
-      "date": "2026-12-29",
-      "topic": "General studies"
-    },
-    {
       "id": "e76f600198f8d8966e12",
       "title": "Global Summits to Watch in 2027: A Reorganizing World - Council on Foreign Relations",
       "summary": "",
@@ -1202,16 +1352,6 @@
       "topic": "International relations"
     },
     {
-      "id": "e89d7b703fc771545981",
-      "title": "Energy law is now at the heart of constitutional governance and national security: Jay Cheema - ET Government",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNklKbE13djlKUmFhVUtzN3lLc3Fxam50NnpTSkFCLWRieGp5QUZZdURmVzdUN2F3UnB3NzhWemVhaUxQaEhHanZQc2dkWnF5WVUydC0zUFJ2X1ZHdUpzTVJ3RWREcmJ5UXllT25reG1QVzFpR0hvX0c5Mkl0NmR2VGhiRHVnaWlBQ3c2MGkxdmF1VzFISmlyT014STA2ZnM0TUFIVXktWEk0aFh2SjlCZ0tIMGZzbkNIaG5lSk5uU193RUtwOUxtc2Juak50eC15c1pUemI2TC00YWk0cVlEMmxoVFhJZXc1SnlGZE1CWmJORHhiemF0UURR0gH_AUFVX3lxTE82Q1V2MU1STGRZU0ZucVkxcFRkYWloV3pJN3A1VlZRQm5ZQVZfclI2a2hfdXlBcWRpdkRwaW1pcTF0ZnBZbEZtSkltUlFZTDd5MTJSZElwT19pT0RUc3VoLVRObnNYM2FRY1FhaG92QU5TeXMwRHhIdVY0TDFvQmIySHpQakphRE9ldnlpS0JvRS1DV29tcktlRGxaaS10MUhIUUJmcGdtc0htUjluak1nMnpQdlcySVJuOV9XTG1MT0MyZ3FQYi1vdnlmT3NmSlJqYUtJQ3BiMDNuRGpvZGl4M01kRndVQi1WMTBiT21wWDkyZ1dlMjJzWGJxTGc3QQ?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-29",
-      "topic": "Governance"
-    },
-    {
       "id": "2ad66f84e3459b34c540",
       "title": "Natural Calamities and the Future of Global Business: Building a Resilient and Sustainable Global Economy - Andaman Chronicle",
       "summary": "",
@@ -1220,6 +1360,16 @@
       "region": "World",
       "date": "2026-12-29",
       "topic": "Economy"
+    },
+    {
+      "id": "e89d7b703fc771545981",
+      "title": "Energy law is now at the heart of constitutional governance and national security: Jay Cheema - ET Government",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNklKbE13djlKUmFhVUtzN3lLc3Fxam50NnpTSkFCLWRieGp5QUZZdURmVzdUN2F3UnB3NzhWemVhaUxQaEhHanZQc2dkWnF5WVUydC0zUFJ2X1ZHdUpzTVJ3RWREcmJ5UXllT25reG1QVzFpR0hvX0c5Mkl0NmR2VGhiRHVnaWlBQ3c2MGkxdmF1VzFISmlyT014STA2ZnM0TUFIVXktWEk0aFh2SjlCZ0tIMGZzbkNIaG5lSk5uU193RUtwOUxtc2Juak50eC15c1pUemI2TC00YWk0cVlEMmxoVFhJZXc1SnlGZE1CWmJORHhiemF0UURR0gH_AUFVX3lxTE82Q1V2MU1STGRZU0ZucVkxcFRkYWloV3pJN3A1VlZRQm5ZQVZfclI2a2hfdXlBcWRpdkRwaW1pcTF0ZnBZbEZtSkltUlFZTDd5MTJSZElwT19pT0RUc3VoLVRObnNYM2FRY1FhaG92QU5TeXMwRHhIdVY0TDFvQmIySHpQakphRE9ldnlpS0JvRS1DV29tcktlRGxaaS10MUhIUUJmcGdtc0htUjluak1nMnpQdlcySVJuOV9XTG1MT0MyZ3FQYi1vdnlmT3NmSlJqYUtJQ3BiMDNuRGpvZGl4M01kRndVQi1WMTBiT21wWDkyZ1dlMjJzWGJxTGc3QQ?oc=5",
+      "source": "Google News · World",
+      "region": "World",
+      "date": "2026-12-29",
+      "topic": "Governance"
     },
     {
       "id": "b34f971973a284074fe2",
@@ -1297,6 +1447,26 @@
       "summary": "President Droupadi Murmu and Vice President C P Radhakrishnan have expressed grief over the loss of lives of young sportspersons in an accident in Kurnool district of Andhra Pradesh. In a social media post, the President extended her condolences to the bereaved families. She also prayed for the speedy recovery of those injured. Prime…",
       "url": "https://newsonair.gov.in/prime-minister-expresses-grief-over-loss-of-lives-in-mishap-in-kurnool/",
       "source": "Akashvani · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-28",
+      "topic": "General studies"
+    },
+    {
+      "id": "4cca51231951442a7701",
+      "title": "Shriram Lifes Retail New Business Premium in Andhra Pradesh & Telangana Grows 21% to ₹161 Crore in H1 FY27 - TheWire.in",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM2hldDNuOUpJT0pMSjlBWDk0U0wzNFZpd1pUb1E5b1VLLXpIQkNOR3VNVFlhWGRkS1lfdlhtRkF1NkRLTFBNdUNvd0E2ODlyQVBocG9acDh3ZWlUV29lcU85N1VOeWFHUzI0S1VoWlBaWlJnLURXMEVRUV9WY1dWUmJNWE41WmZTSzdpS1ZIWUpYejNRWDd4aklYcXZOeGdEdFEwdXc2b1hFYVpWZ0c4OEhkQVBjZ0VQNGNQUlBrcmNQWEZST2V4c3lUUUpVQ1pIM3ljejlzWTI3b2MtQlBRT2JDY0XSAeoBQVVfeXFMTWNJUk9yOHUweHlacWpLanFyX2FnbkVWMkcwUG1wR1VlMm44WTlwQXhBVUQxQjJIYzR5WHN4YnY4UjFBR1pTRENUdEF2NWR4bHBOSnU3bUlweDdzSkJHMnFhUlNHQjQ4ZVM4eHZwZ0xUdk9QTzY2WGNSZDBKam9tNHRfUV9JeUduRlJPRUFiVlhhSjZXelZqNVpfeWNBMjlxMHhZbjU4M3pkUnZZanFISnhxZ1hObVRzVkZOaG1sMVFNaGU1MldvWEJCck9HMmMyanl6SU1JZzdkRk0zZVo0dlNnT2xYdkhYNzBn?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-28",
+      "topic": "General studies"
+    },
+    {
+      "id": "70465fd835c319782852",
+      "title": "TVK responsible for slipping investment projects to Andhra Pradesh: BJP - DT Next",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzFUMFBsR0Z6REM3QkVMUWxpN081Q1YwVW11S0lIUldRQzdKV091WmlXOWdDeXZaOE1pcVY0WktRSGhlTFRyN2hZZTl5cVYxZGd2QkFTRnlSXzF4aXgtRTVfa0I4ZHB1dHdvbWRpWXVOMGlFZnduSnRSQmFUNTFacURMSHpfU3RObHdDZk52OTVlS0tSSHVsYUxaMnlUOWZ0VnkyNGFacmh2dzTSAbgBQVVfeXFMT1NjS0prNm9UWktzWkJBRlpJcFlka3N4bUR3OXhKbjJDaXV5eWNSQzViMWpFdVdoWmgzOEU5V0Q0b0xROGVSbEI3UzdmTmZqUUFWbW5LYmZnRDYwYXVSUkFmWi1qSFlSU3dVWTFhazJON0VmNGs5YlhtWldKdXgwTmtrb1cwT2VqZW1oR3ZyYlEydkk5Mm16S3c5RlplZU1sNTVhbzR5bFJ5REpNS1BaQ3N4NngzbDJzeQ?oc=5",
+      "source": "Google News · Andhra Pradesh",
       "region": "Andhra Pradesh",
       "date": "2026-12-28",
       "topic": "General studies"
@@ -1480,6 +1650,16 @@
       "region": "Andhra Pradesh",
       "date": "2026-12-26",
       "topic": "Governance"
+    },
+    {
+      "id": "32465fda0dd9a418f22c",
+      "title": "Andhra CM lays foundation stone for Skyroot Aerospace campus in Tirupati - ET Telecom",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3FJeU14akh4VlM2SG1mM19XN1FyUzNBN2RmUjltS1h3RVhyVGtaRFZSdGVFT3l1TU1PNHlTQVV0MjlXeklHZGdDckY4cFdnaUZTb1NqdzB2LUYyWWZQWngyM1lobGhERm5XSEEtLVNkS2plcHdyTVl3a25qbmhNRlpwZHZfdW92XzZPMzFkVjl4ZkpOZzhIUnN1NlNkVjlJVVdBc0xYNlBLeGpycjJHS0RCeWlBSEpOU2E3bkdac2dIMDlPYks3Q0ZpZi1abUtiT1I5d2Vn0gHbAUFVX3lxTFBRVEJuRFVvN1dkUkh4Mnl3RHBKTmZYcHVabVNfN3VxMV9PQ01NNTFoZk05YmlrU2ZXM0ZHT1ZjZWtCbXo3X2k4M3JzTEU5SGU5MkZOYUZCSk4tVXBNSzlBcHF6NTBXU0x3eWZHRnltX3g0VUNqZS1lVlpaVmdRZjBEeFdHbll4ZV9wVHNER0txZU9vSk9Nb0F3aGxsUWxtVUNrTV9pOTdia3dBN3hOWWJsQlFpRFlubHhpa1FIVWhUMFFST1VjaU5vT1l6ZzhmTllxYjVxLVlCLXdldw?oc=5",
+      "source": "Google News · Andhra Pradesh",
+      "region": "Andhra Pradesh",
+      "date": "2026-12-26",
+      "topic": "General studies"
     },
     {
       "id": "94908e2b42121c9b63e2",
@@ -1992,76 +2172,6 @@
       "topic": "International relations"
     },
     {
-      "id": "d6b01c3b277154b348c9",
-      "title": "US extends trade truce with China by six months until July 10 next year",
-      "summary": "The United States and China have extended their trade truce by another six months, until 10th July of next year. As per the agreement, both countries will maintain lower tariff rates and ease export restrictions, including China’s rare earth elements, which are crucial for manufacturing electric vehicles, fighter jets and missiles. The…",
-      "url": "https://newsonair.gov.in/us-extends-trade-truce-with-china-by-six-months-until-july-10-next-year/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "Economy"
-    },
-    {
-      "id": "aa501e5c61271ad54591",
-      "title": "Canada extends work permits for eligible foreign workers in Quebec by one year",
-      "summary": "Canada has extended a temporary immigration measure by one year, allowing eligible foreign workers, including Indians, in Quebec to continue working for their existing employers for up to 12 additional months while seeking permanent residence. The Canadian Immigration Department has extended the deadline for applications under the scheme…",
-      "url": "https://newsonair.gov.in/canada-extends-work-permits-for-eligible-foreign-workers-in-quebec-by-one-year/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "Governance"
-    },
-    {
-      "id": "34a6ff5d3ff90b3c43b4",
-      "title": "India terms UN Security Council’s failure to agree on successor to Guterres unfortunate",
-      "summary": "India has termed the UN Security Council’s failure to agree on a permanent successor to outgoing Secretary-General António Guterres very unfortunate. India’s Permanent Representative to the UN, Parvathaneni Harish, said that the impasse underscores the urgent need for meaningful UN Security Council reform and a stronger role for the…",
-      "url": "https://newsonair.gov.in/india-terms-un-security-councils-failure-to-agree-on-successor-to-guterres-unfortunate/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "International relations"
-    },
-    {
-      "id": "1d820dd1c23d0edc7a22",
-      "title": "Sam Altman calls for dedicated US federal agency to regulate advanced AI systems",
-      "summary": "OpenAI Chief Executive Officer Sam Altman has urged the US government to establish a dedicated federal agency to regulate advanced artificial intelligence systems, saying AI models are becoming smarter than humans in certain areas. In a social media post, Mr Altman said the rapid advancement of AI represents a qualitative shift requiring…",
-      "url": "https://newsonair.gov.in/sam-altman-calls-for-dedicated-us-federal-agency-to-regulate-advanced-ai-systems/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "Science"
-    },
-    {
-      "id": "f13d06978512fc18ab14",
-      "title": "India extends support to Catherine Pollard as UN caretaker Secretary-General",
-      "summary": "India has extended full support to Guyanese diplomat Catherine Pollard, who has been appointed Caretaker Secretary-General of the United Nations. However, India has termed the Security Council’s failure to select a successor to incumbent Secretary-General António Guterres as unfortunate. India’s Permanent Representative to the UN,…",
-      "url": "https://newsonair.gov.in/india-extends-support-to-catherine-pollard-as-un-caretaker-secretary-general/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "International relations"
-    },
-    {
-      "id": "ca38545653b0e417bed9",
-      "title": "UN General Assembly approves Catherine Pollard as caretaker secretary-general",
-      "summary": "United Nations has given final approval for senior UN official Catherine Pollard to run the global organisation as a caretaker secretary-general starting January 1, while the deeply divided Security Council keeps trying to reach agreement on the next UN chief. The 193-member General Assembly approved the Security Council’s recommendation…",
-      "url": "https://newsonair.gov.in/un-general-assembly-approves-catherine-pollard-as-caretaker-secretary-general/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "International relations"
-    },
-    {
-      "id": "b3065468382852f70953",
-      "title": "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman",
-      "summary": "The Indian-flagged Shipping Corporation of India vessel Desh Mahima swiftly responded to the distress call and carried out a remarkable rescue operation. This comes after Tuesday’s projectile attack on Panama-flagged bulk carrier MV KEN G in the Gulf of Oman. This was informed by Union Minister of Ports, Shipping and Waterways,…",
-      "url": "https://newsonair.gov.in/indian-vessel-desh-mahima-rescues-13-crew-members-including-six-indians-after-gulf-of-oman-attack/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-24",
-      "topic": "International relations"
-    },
-    {
       "id": "2674fe1d15969bcd9a94",
       "title": "మహిళలు ప్రభుత్వ రుణ సదుపాయాలను సద్వినియోగం చేసుకుని ఆర్థికంగా ఎదగాలి…",
       "summary": "మహిళలు ప్రభుత్వ రుణ సదుపాయాలను సద్వినియోగం చేసుకుని ఆర్థికంగా ఎదగాలి… గెటొస్ కేఫ్‌ను ప్రారంభించిన జిల్లా కలెక్టర్ నాగరాణి, ఎమ్మెల్యే రామాంజనేయులు… విసాకోడేరు వంతెన సమీపంలో కలెక్టరేట్‌కు వెళ్లే మార్గంలో డీఆర్‌డీఏ స్వయం సహాయక సంఘాల విభాగం ఆధ్వర్యంలో, ఆంధ్రా బ్యాంకు ద్వారా ప్రధానమంత్రి సూక్ష్మ, చిన్న, మధ్యతరహా పరిశ్రమల (పీఎంఎస్ఎంఈ) పథకం…",
@@ -2080,56 +2190,6 @@
       "region": "Andhra Pradesh",
       "date": "2026-12-23",
       "topic": "Economy"
-    },
-    {
-      "id": "02beb8efe1cb26076193",
-      "title": "G20 Met, Signed, and Split - Foreign Policy in Focus",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvYWI2NmRGVEJWdm81TFU2cnpLM1I1U0M3ZXNoRTZHakxiZnlBS0F0T1ZoM1RCbHNpaXEteHRxUkZHSHE3VDdHMkNSbFZsS096a1hwUQ?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-23",
-      "topic": "International relations"
-    },
-    {
-      "id": "6c57e6149020de16708b",
-      "title": "Years in Review - Geneva Environment Network",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdWU0RFMG9lX0ZJTFJXNlVlTjRrVFhsa09UbkdkR2w1RTlMU19sRUpmU1BiN0lwNlFDX1VkcU16UGR4M2pwVVhFeEdaOVFkTWQ0UkV5NUpzeUdLVlMtUmk1UnNjZnFLYzlldHdwVDhIdjdKVVJNVUdVWEtWWG8tZDZR?oc=5",
-      "source": "Google News · World",
-      "region": "World",
-      "date": "2026-12-23",
-      "topic": "Environment"
-    },
-    {
-      "id": "6194d78cdb6405a776ae",
-      "title": "16 people killed in Russian attack across Ukraine just before proposed Christmas ceasefire",
-      "summary": "At least 16 people have been killed and dozens injured in a Russian missile and drone attack across Ukraine, just hours before a proposed 48-hour Christmas ceasefire. Ukrainian President Volodymyr Zelenskyy said Russia launched more than 240 attack drones and dozens of ballistic and cruise missiles in the overnight assault. The attacks…",
-      "url": "https://newsonair.gov.in/16-people-killed-in-russian-attack-across-ukraine-just-before-proposed-christmas-ceasefire/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-23",
-      "topic": "International relations"
-    },
-    {
-      "id": "b9a0ff53bd352d7153d4",
-      "title": "Bangladesh gets $378m funding from World Bank for health, digital projects",
-      "summary": "The World Bank has approved two projects worth a combined 378 million US dollars to help Bangladesh strengthen its healthcare preparedness and expand broadband connectivity and digital public services. The funding includes 160 million dollars for the Digital Service Transformation for Access and Resilience (DSTAR) project and 218 million…",
-      "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-23",
-      "topic": "International relations"
-    },
-    {
-      "id": "410440825d4b40249807",
-      "title": "Japan: Keisei Electric Railway commuter train derails in Tokyo, 5 passengers injured",
-      "summary": "In Japan, five passengers were injured when a Keisei Electric Railway commuter train went off the tracks during the morning rush hour in eastern Tokyo today. According to reports, the eight-coach train derailed around 8:40 AM local time between Oshiage and Keisei-Hikifune stations. Two coaches of the train came off the elevated tracks…",
-      "url": "https://newsonair.gov.in/japan-keisei-electric-railway-commuter-train-derails-in-tokyo-5-passengers-injured/",
-      "source": "Akashvani · International",
-      "region": "World",
-      "date": "2026-12-23",
-      "topic": "International relations"
     },
     {
       "id": "4434e5c6555a6435d339",
@@ -2690,66 +2750,6 @@
       "region": "Andhra Pradesh",
       "date": "2026-12-11",
       "topic": "International relations"
-    },
-    {
-      "id": "1620aae4be8fefc66bfd",
-      "title": "Andhra Pradesh Cabinet approves Bay Tech City project in Vizag - The New Indian Express",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSE9hd0FMQk5FUjRHN05SbktvazN1U25NWnhMT2ZDWWMwUmtEMnR0cVFONDdHXzVpMUdic01SaEdHbEVWcm5OSUJ5T1ZLN0JLNXhpcHVkN2R1MldqTHcyRjc1MVRFT0lDbHZlMWZKMmI2Um9kT1NBTHZrQUI2bUZMWDduVVNXZS1QNkJBRmFnTmZBX0F1WHFkSDR6WjRiUDdXeXB3VGJVOVAwXzRiTjRyVlpJbmZ6UXdFMDZrd2tmNmxuNXE0Y0hEYdIB1gFBVV95cUxPT0ZDOHJVSFNlWnJDWTNYUzgyaGdGY3FJdThhSk8zTWZOSXVUa2NoeVRZN0Vha29aQWYtUlp1VTBaemp6N05FY24yNzh5MkR1OGk0QUpXaEZqWHVwaDBLVjhqdXpjTy1QRTZXZkw0MUt6dGYyWG03cjhpWWcwWExteU5Uc2tINlRORGp5VmdfY2JzNFlJVE1teTNNekN3ZGVvUnI5ZjhpaThDdHkwQzdqRnpON05fTGVDZmhTa3JFUU9ZdjNoQzItOHY1Ujg1SXBDT29rTVdR?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "Governance"
-    },
-    {
-      "id": "1ed8dd354f7bfc13a745",
-      "title": "Andhra Pradesh Cabinet approves Bay Tech City project in Visakhapatnam - ProjectsMonitor",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGhQbThrMVNjY00yMG1aZE1vZV83NGE3MFNBQTNxV0J4eklsZVhwNV80MWliSDU4VElEbUpyU01kUEdxekdBM1R3UFk1XzlpaGJsTG80M21MS3dsM1ktRjd6NVRZTEN0Ykx1bEFCR3RLMGtKNUpCYUh3T2tJb3FKWDlSdkpvaG1LZC15aWRoM1ltb2Fvb1k1YnlzX21YNFpaUkVsOEhQcUVfUm91WGoxVVlUYTU?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "Governance"
-    },
-    {
-      "id": "91ee85dc08372277baaf",
-      "title": "Jagan Mohan Reddy claims credit for aqua growth in Andhra Pradesh - The New Indian Express",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQXzh2NkxvLXNwN1ZyZlIzRmRiUmhyeHFhR21xVUEycTJGUklRNi1QTTIwSWUxaDNvMnY5V0JURk9iZWs2bDhmNG4wTnJ6ZXBjU2E3VTFGLUZETkRYN2JpZ2pHWmhoaGpCME1VdndoNktZSUJYcHhyZS1OV2ZUYjB1RkNhLTlabUhPdVFJN2xaVTE5b2tSYi1HWlhoa1hwaHpCeHZpTXEtdTc5bGQyOXBuMkdNdG1XT1lmTzAyUlBMb1pMdXo5SEN3bm1uMkbSAdoBQVVfeXFMT1piRi0zb0RxOXNaZmNybi1VTWVBbzhUSFdkTmpCckNoclZHREtvUTNxdUZqaVI4aDJKS3V2eGZFay0yM3JzNzJNY2pSNjF3cU4tb2xIQnljNmVYY3ZNTDNoTlFOOTc1MmtabUd2b21RM3ZQUkJMQUl0N2hZbGpQTGtETmlqRnhvcmZ5cHFGTzBRZ2dtX0V6Y21TSnlVZDFaalVzaW4yVTVvZTVqV2p4cGtnRFFmZkRiWXR1X055SFhraEQxMjU4cWFzRGNNTG9aS096eHZxX2xCZ0E?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "General studies"
-    },
-    {
-      "id": "7538236d9de7a65e5674",
-      "title": "RECPDCL Tenders Transmission System for Renewable Energy in Andhra Pradesh - Mercomindia.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZm4xNmZBd290eDNaODltNHg2Y3duQ21FQUpWeDktcXhlekxuakdKUm9fN25HR0pyYXJSSXVOMjFHRVhSNnhicEJWeksyT2NSOHlUYjVrbjFOT0dDQWxkVTNpdjNSckZodFRkNEZlRldyVE1Qb0NFaXkzcDU1Z3NscGNMeHJFQUZhN1BjdU45M3VmVVBuRjZhY2RXSjVXcW8?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "Environment"
-    },
-    {
-      "id": "f082aa4c88b8efe9e153",
-      "title": "Andhra Pradesh clears AM/NS India's slurry pipeline to cross rivers for Anakapalli steel plant - PropNewsTime",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3FXcFp4cExaVWoxWjUxa0VtRHJtMHZzdnF4a0xUVGpSU3FiY0ppcUJvQ2p1Zmw5U0l4NzBZS2xjazBSa2F6NzRJenVoRGtNUXRxTU43cFhmRzF0VGV3UW4zc3pVMUV2V2VIUkRiVlFLVGpYRl95T0hIQVBJWXF5RmZuOC1QV3Bmdkh1ekxxWTRQMF9qNzF3VHIwNWphYXpVTi0xcUlkMkdCaFU2RnEwbmUtZTNsc21KemxwNkFUUlZfNFI2T2xscXFCQzZaVzZ1TkJQRW5pcnlpZ01xeVFB?oc=5",
-      "source": "Google News · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-11",
-      "topic": "Geography"
-    },
-    {
-      "id": "2448d5599115a16deeec",
-      "title": "Thirteen states ratify Constitution (132nd Amendment) Bill, 2026 so far",
-      "summary": "Thirteen states have ratified the Constitution (132nd Amendment) Bill, 2026, so far. These include Bihar, Andhra Pradesh, Assam, Madhya Pradesh, Manipur, Maharashtra, Meghalaya, Arunachal Pradesh, Mizoram, Chhattisgarh, Odisha, Gujarat and Uttarakhand. The Bill provides 33% reservation for women in the Lok Sabha and State Legislative…",
-      "url": "https://newsonair.gov.in/thirteen-states-ratify-constitution-132nd-amendment-bill-2026-so-far/",
-      "source": "Akashvani · Andhra Pradesh",
-      "region": "Andhra Pradesh",
-      "date": "2026-12-10",
-      "topic": "Governance"
     }
   ]
 }
